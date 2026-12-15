@@ -4,9 +4,9 @@
     {
       "relative_path": "books/children/dot-above-the-sand/A Dot Above the Sand.pdf",
       "language": "en",
-      "pages": 65,
-      "pdf_sha256": "2aeadce84eab9b93230f7a951232f5bbc18fc9fff69ed6c4560fcc19f04460bc",
-      "bytes": 1523865,
+      "pages": 26,
+      "pdf_sha256": "23ee121ed331198863ba5496e5dd5b9a43db3405b8a76fdbac5123b993226aca",
+      "bytes": 2933741,
       "page_size_mm": [
         90,
         160
@@ -15,9 +15,9 @@
     {
       "relative_path": "books/children/dot-above-the-sand/Точка над песком.pdf",
       "language": "ru",
-      "pages": 73,
-      "pdf_sha256": "ef3238b731786c2784dfdef1aaa29c556ff6d00474a6d33d146859b6497eda56",
-      "bytes": 1728020,
+      "pages": 29,
+      "pdf_sha256": "7a74982bb510057fcd7bee439ae56ded1ac9a86e3945478a6c190153be0f9ae5",
+      "bytes": 3055447,
       "page_size_mm": [
         90,
         160
