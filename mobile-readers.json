@@ -2,7 +2,7 @@
   "schema": 1,
   "editions": [
     {
-      "relative_path": "books/children/dot-above-the-sand/A Dot Above the Sand.pdf",
+      "relative_path": "books/children/dot-above-the-sand/Dot_mobile_clean.pdf",
       "language": "en",
       "pages": 26,
       "pdf_sha256": "23ee121ed331198863ba5496e5dd5b9a43db3405b8a76fdbac5123b993226aca",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "relative_path": "books/children/dot-above-the-sand/Точка над песком.pdf",
+      "relative_path": "books/children/dot-above-the-sand/Tochka_mobile_clean.pdf",
       "language": "ru",
       "pages": 29,
       "pdf_sha256": "7a74982bb510057fcd7bee439ae56ded1ac9a86e3945478a6c190153be0f9ae5",
