@@ -4,9 +4,9 @@
     {
       "relative_path": "books/children/dot-above-the-sand/Dot_mobile_clean.pdf",
       "language": "en",
-      "pages": 26,
-      "pdf_sha256": "23ee121ed331198863ba5496e5dd5b9a43db3405b8a76fdbac5123b993226aca",
-      "bytes": 2933741,
+      "pages": 43,
+      "pdf_sha256": "0c55b3a7ca6bdc01b3305f24ea04a15275145c04015f1193c35817ef66af111f",
+      "bytes": 3506403,
       "page_size_mm": [
         90,
         160
@@ -15,9 +15,9 @@
     {
       "relative_path": "books/children/dot-above-the-sand/Tochka_mobile_clean.pdf",
       "language": "ru",
-      "pages": 29,
-      "pdf_sha256": "7a74982bb510057fcd7bee439ae56ded1ac9a86e3945478a6c190153be0f9ae5",
-      "bytes": 3055447,
+      "pages": 44,
+      "pdf_sha256": "5b213dfe46cd6a3aebae132ef9d9740b0bfa120a3d1b93c93534e895ecb5a22a",
+      "bytes": 3733268,
       "page_size_mm": [
         90,
         160
