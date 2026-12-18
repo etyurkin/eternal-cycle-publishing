@@ -644,11 +644,12 @@
       "id": "six-spray-cans",
       "category": "fiction",
       "series": "absurdity-factory",
-      "title_en": "Six Spray Cans That Didn’t Exist",
+      "title_en": "Six Spray Cans That Did Not Exist",
       "title_ru": "Шесть баллонов, которых не существовало",
       "note_en": "Absurdity Factory · Kwark and Raccoon",
       "note_ru": "Фабрика Абсурдов · Кварк и Енот",
       "file_stems": {
+        "en": "Six Spray Cans That Did Not Exist",
         "ru": "Шесть баллонов, которых не существовало"
       },
       "editions": [
@@ -660,11 +661,20 @@
           "note_en": "Mobile reading edition",
           "note_ru": "Издание для чтения с телефона",
           "approved_languages": [
+            "en",
             "ru"
           ],
           "bundle": false
         }
-      ]
+      ],
+      "gallery_cover_en": {
+        "path": "assets/covers/six-spray-cans-en.jpg",
+        "kind": "pdf-title-page",
+        "pdf": "books/fiction/absurdity-factory/six-spray-cans/Six Spray Cans That Did Not Exist.pdf",
+        "pdf_sha256": "cac6a20d258565e9be04d43af18cda5c66c6d9dfbbc779d02979d3b95c9a1326",
+        "page": 1,
+        "sha256": "7e1b705a38817cfe4695528dcc4208a0a9c254b57f9cd4bec6c3f536e6c2fa37"
+      }
     }
   ]
 }
