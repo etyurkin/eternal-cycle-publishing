@@ -605,6 +605,7 @@
       "note_en": "Absurdity Factory · A manual",
       "note_ru": "Фабрика Абсурдов · Мануал",
       "file_stems": {
+        "en": "The Book of Side Effects",
         "ru": "Книга побочных эффектов"
       },
       "editions": [
@@ -616,6 +617,7 @@
           "note_en": "Mobile reading edition",
           "note_ru": "Издание для чтения с телефона",
           "approved_languages": [
+            "en",
             "ru"
           ],
           "bundle": false
@@ -628,6 +630,14 @@
         "pdf_sha256": "9553d3c66cc2f923f88a6a79dbc98011bc73caa6e2ffec48367615b3c0abf34b",
         "page": 1,
         "sha256": "d811422e4caec4ed7201d91c95d0336fb69bb371975381571e7c5742812ef44f"
+      },
+      "gallery_cover_en": {
+        "path": "assets/covers/book-of-side-effects-en.jpg",
+        "kind": "pdf-title-page",
+        "pdf": "books/fiction/absurdity-factory/book-of-side-effects/The Book of Side Effects.pdf",
+        "pdf_sha256": "4fa8b3541626884c6fc6fef0404a53a022c682cac25dfb5d4430617907625c87",
+        "page": 1,
+        "sha256": "df3cfafec81a3322d827023790ff9dfc2fa1ea431d08875ded9704ead26d6e2c"
       }
     },
     {
