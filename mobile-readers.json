@@ -2,6 +2,28 @@
   "schema": 1,
   "editions": [
     {
+      "relative_path": "books/children/dot-above-the-sand/A Dot Above the Sand.pdf",
+      "language": "en",
+      "pages": 43,
+      "pdf_sha256": "0c55b3a7ca6bdc01b3305f24ea04a15275145c04015f1193c35817ef66af111f",
+      "bytes": 3506403,
+      "page_size_mm": [
+        90,
+        160
+      ]
+    },
+    {
+      "relative_path": "books/children/dot-above-the-sand/Точка над песком.pdf",
+      "language": "ru",
+      "pages": 44,
+      "pdf_sha256": "5b213dfe46cd6a3aebae132ef9d9740b0bfa120a3d1b93c93534e895ecb5a22a",
+      "bytes": 3733268,
+      "page_size_mm": [
+        90,
+        160
+      ]
+    },
+    {
       "relative_path": "books/children/in-the-beginning-there-was-a-question/In the Beginning There Was a Question.pdf",
       "language": "en",
       "pages": 120,
@@ -150,6 +172,17 @@
       "pages": 77,
       "pdf_sha256": "830dbb0102e472e028d0b46bede4b0f52b7a8a4211d1c3b790c948582898a3f8",
       "bytes": 466082,
+      "page_size_mm": [
+        90,
+        160
+      ]
+    },
+    {
+      "relative_path": "books/fiction/absurdity-factory/six-spray-cans/Six Spray Cans That Did Not Exist.pdf",
+      "language": "en",
+      "pages": 17,
+      "pdf_sha256": "cac6a20d258565e9be04d43af18cda5c66c6d9dfbbc779d02979d3b95c9a1326",
+      "bytes": 45866,
       "page_size_mm": [
         90,
         160
