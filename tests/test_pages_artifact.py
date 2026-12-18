@@ -61,7 +61,7 @@ class PagesArtifactTests(unittest.TestCase):
             self.assertEqual(set(before) - set(after), remote | covers)
             cards = json.loads((ROOT / 'gallery/books.json').read_text())
             details = {'editions/'+c['id']+'/'+c['language']+'/index.html' for c in cards}
-            self.assertEqual(len(after), 114 + len(details))
+            self.assertEqual(len(after), 117 + len(details))
             self.assertTrue(details.issubset(after))
             for rel in set(after) - set(PAGES) - details:
                 self.assertEqual(after[rel], before[rel])
@@ -74,7 +74,7 @@ class PagesArtifactTests(unittest.TestCase):
             for rel in (*PAGES, *sorted(details)):
                 text = (site / rel).read_text()
                 self.assertIn('<span>Eternal Cycle Publishing</span>', text)
-                self.assertEqual(text.count('<article '), 1 if rel in details else (17 if rel.startswith('ru/') else 16))
+                self.assertEqual(text.count('<article '), 1 if rel in details else (17 if rel.startswith('ru/') else 17))
                 parser = Links()
                 parser.feed(text)
                 for url in parser.urls:
