@@ -134,6 +134,17 @@
       ]
     },
     {
+      "relative_path": "books/fiction/absurdity-factory/book-of-side-effects/The Book of Side Effects.pdf",
+      "language": "en",
+      "pages": 23,
+      "pdf_sha256": "4fa8b3541626884c6fc6fef0404a53a022c682cac25dfb5d4430617907625c87",
+      "bytes": 44321,
+      "page_size_mm": [
+        90,
+        160
+      ]
+    },
+    {
       "relative_path": "books/fiction/absurdity-factory/book-of-side-effects/Книга побочных эффектов.pdf",
       "language": "ru",
       "pages": 28,
