@@ -55,13 +55,13 @@ class PagesArtifactTests(unittest.TestCase):
             self.assertEqual(result['preserved_cover_urls'], 26)
             self.assertEqual(result['pinned_remote_covers'], 6)
             self.assertEqual(result['removed_cover_bytes'], 10866467)
-            self.assertEqual(result['preserved_reader_urls'], 78)
+            self.assertEqual(result['preserved_reader_urls'], 76)
             self.assertEqual(result['pinned_remote_readers'], 12)
             self.assertEqual(result['removed_binary_bytes'], 28253887)
             self.assertEqual(set(before) - set(after), remote | covers)
             cards = json.loads((ROOT / 'gallery/books.json').read_text())
             details = {'editions/'+c['id']+'/'+c['language']+'/index.html' for c in cards}
-            self.assertEqual(len(after), 111 + len(details))
+            self.assertEqual(len(after), 114 + len(details))
             self.assertTrue(details.issubset(after))
             for rel in set(after) - set(PAGES) - details:
                 self.assertEqual(after[rel], before[rel])
@@ -74,7 +74,7 @@ class PagesArtifactTests(unittest.TestCase):
             for rel in (*PAGES, *sorted(details)):
                 text = (site / rel).read_text()
                 self.assertIn('<span>Eternal Cycle Publishing</span>', text)
-                self.assertEqual(text.count('<article '), 1 if rel in details else (17 if rel.startswith('ru/') else 15))
+                self.assertEqual(text.count('<article '), 1 if rel in details else (17 if rel.startswith('ru/') else 16))
                 parser = Links()
                 parser.feed(text)
                 for url in parser.urls:
