@@ -113,14 +113,15 @@ class GalleryTests(unittest.TestCase):
   for b in json.loads((ROOT/'gallery/books.json').read_text()):
    self.assertTrue(b['description_source']['chapters']);self.assertEqual(b['description_source']['epub'],b['files']['epub'])
    verify_provenance(SOURCE,b)
- def test_eight_unbundled_cards_have_no_zip_links_or_notes(self):
+ def test_ten_unbundled_cards_have_no_zip_links_or_notes(self):
   from catalog_common import load_catalog
   _,rows=load_catalog(SOURCE)
   unbundled={(r['book']['id'],r['language']) for r in rows if r['archive'] is None}
   self.assertEqual(unbundled,{
    ('introduction-to-the-programmers-profession','ru'),('code-bites','en'),
    ('book-of-side-effects','ru'),('book-of-side-effects','en'),
-   ('six-spray-cans','ru'),('six-spray-cans','en'),('blueprint-we-made-it','en'),('blueprint-we-made-it','ru')})
+   ('six-spray-cans','ru'),('six-spray-cans','en'),('blueprint-we-made-it','en'),('blueprint-we-made-it','ru'),
+   ('kind-man','ru'),('kind-man','en')})
   self.assertEqual(sum(r['archive'] is not None for r in rows),26)
   books=json.loads((ROOT/'gallery/books.json').read_text())
   for b in books:
