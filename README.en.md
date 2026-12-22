@@ -7,7 +7,7 @@ Original covers, short descriptions, and books laid out for reading on your phon
 
 [Home](README.md) · [English](README.en.md) · [Русский](README.ru.md)
 
-16 works in 17 volumes are available below, including both volumes of Seven Kings. Every listed language edition has PDF and EPUB. ZIP bundles are available only where linked.
+17 works in 18 volumes are available below, including both volumes of Seven Kings. Every listed language edition has PDF and EPUB. ZIP bundles are available only where linked.
 
 These are the approved mobile reading editions. PDF pages use a 90 × 160 mm phone-friendly layout; EPUBs work with reading apps, and each available ZIP contains its matching PDF and EPUB. See the [edition policy](EDITION_POLICY.md).
 
@@ -98,6 +98,13 @@ Absurdity Factory · Kwark and Raccoon
 - **Русский (ru) · edition 1**: [PDF](https://raw.githubusercontent.com/etyurkin/eternal-cycle-publishing/main/books/fiction/absurdity-factory/six-spray-cans/%D0%A8%D0%B5%D1%81%D1%82%D1%8C%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D1%85%20%D0%BD%D0%B5%20%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE.pdf) · [EPUB](https://raw.githubusercontent.com/etyurkin/eternal-cycle-publishing/main/books/fiction/absurdity-factory/six-spray-cans/%D0%A8%D0%B5%D1%81%D1%82%D1%8C%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%BE%D0%BD%D0%BE%D0%B2%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D1%85%20%D0%BD%D0%B5%20%D1%81%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE%D0%B2%D0%B0%D0%BB%D0%BE.epub)
 
 ## Technology & learning
+
+### The Kind Man Who Decided to Make Everyone Kind / Добрый человек, который решил сделать всех добрыми
+
+Absurdity Factory · A story
+
+- **English (en) · edition 1**: [PDF](https://raw.githubusercontent.com/etyurkin/eternal-cycle-publishing/main/books/fiction/absurdity-factory/kind-man/The%20Kind%20Man%20Who%20Decided%20to%20Make%20Everyone%20Kind.pdf) · [EPUB](https://raw.githubusercontent.com/etyurkin/eternal-cycle-publishing/main/books/fiction/absurdity-factory/kind-man/The%20Kind%20Man%20Who%20Decided%20to%20Make%20Everyone%20Kind.epub)
+- **Русский (ru) · edition 1**: [PDF](https://raw.githubusercontent.com/etyurkin/eternal-cycle-publishing/main/books/fiction/absurdity-factory/kind-man/%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%B9%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9%20%D1%80%D0%B5%D1%88%D0%B8%D0%BB%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B2%D1%81%D0%B5%D1%85%20%D0%B4%D0%BE%D0%B1%D1%80%D1%8B%D0%BC%D0%B8.pdf) · [EPUB](https://raw.githubusercontent.com/etyurkin/eternal-cycle-publishing/main/books/fiction/absurdity-factory/kind-man/%D0%94%D0%BE%D0%B1%D1%80%D1%8B%D0%B9%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9%20%D1%80%D0%B5%D1%88%D0%B8%D0%BB%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B2%D1%81%D0%B5%D1%85%20%D0%B4%D0%BE%D0%B1%D1%80%D1%8B%D0%BC%D0%B8.epub)
 
 ### Introduction to the Programmer’s Profession / Введение в профессию программиста
 

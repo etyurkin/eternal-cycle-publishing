@@ -675,6 +675,34 @@
         "page": 1,
         "sha256": "7e1b705a38817cfe4695528dcc4208a0a9c254b57f9cd4bec6c3f536e6c2fa37"
       }
+    },
+    {
+      "id": "kind-man",
+      "category": "fiction",
+      "series": "absurdity-factory",
+      "title_en": "The Kind Man Who Decided to Make Everyone Kind",
+      "title_ru": "Добрый человек, который решил сделать всех добрыми",
+      "note_en": "Absurdity Factory · A story",
+      "note_ru": "Фабрика Абсурдов · Рассказ",
+      "file_stems": {
+        "en": "The Kind Man Who Decided to Make Everyone Kind",
+        "ru": "Добрый человек, который решил сделать всех добрыми"
+      },
+      "editions": [
+        {
+          "version": 1,
+          "status": "published",
+          "approved_for_publication": true,
+          "year": 2026,
+          "note_en": "Mobile reading edition",
+          "note_ru": "Издание для чтения с телефона",
+          "approved_languages": [
+            "en",
+            "ru"
+          ],
+          "bundle": false
+        }
+      ]
     }
   ]
 }
