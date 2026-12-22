@@ -379,8 +379,8 @@
       "relative_path": "books/fiction/absurdity-factory/kind-man/The Kind Man Who Decided to Make Everyone Kind.pdf",
       "language": "en",
       "pages": 95,
-      "pdf_sha256": "d95ed883bb70c81fe095d11b0d8cc2f394367d860a7ed1668f9cb763e9601582",
-      "bytes": 434790,
+      "pdf_sha256": "1adabad3a32f3f30bfc2ac180fba2623c653f5597c9b954ebe7a7784c9e23b4d",
+      "bytes": 433308,
       "page_size_mm": [
         90,
         160
@@ -390,8 +390,8 @@
       "relative_path": "books/fiction/absurdity-factory/kind-man/Добрый человек, который решил сделать всех добрыми.pdf",
       "language": "ru",
       "pages": 96,
-      "pdf_sha256": "61888bc000f9c911a99375e54972eb4f21519eec8a6cc646c82e844cd2063e4f",
-      "bytes": 435472,
+      "pdf_sha256": "7a7112f8eae2b5e1da33a05b73f5b523a9d8a099729859c3a59af6652f3c0346",
+      "bytes": 447505,
       "page_size_mm": [
         90,
         160
