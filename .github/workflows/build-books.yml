@@ -6,19 +6,34 @@ on:
     branches: [main]
     paths:
       - "sources/**/*.md"
-      - "books/ideas/open-state/**/*.md"
+      - "books/**/*.md"
+      - "books/**/*.pdf"
+      - "books/**/*.epub"
+      - "gallery/**"
+      - "scripts/build_gallery.py"
       - ".github/workflows/build-books.yml"
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
     name: Build PDF and EPUB with Pandoc/XeLaTeX
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Check out repository
+      - name: Check out repository with full history
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Install Pandoc and XeLaTeX
         run: |
           sudo apt-get update
@@ -94,3 +109,104 @@ jobs:
             dist/**
             build-logs/**
           if-no-files-found: warn
+      - name: Build site HTML with book updated timestamps
+        shell: bash
+        run: |
+          python3 scripts/build_gallery.py --output _site
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          from datetime import datetime, timezone
+          from pathlib import Path
+          def strings(x):
+              if isinstance(x, str):
+                  yield x
+              elif isinstance(x, dict):
+                  for v in x.values():
+                      yield from strings(v)
+              elif isinstance(x, list):
+                  for v in x:
+                      yield from strings(v)
+          def last_change(paths):
+              dates = []
+              for p in sorted(set(paths)):
+                  out = subprocess.run(['git', 'log', '-1', '--format=%cI', '--', p], capture_output=True, text=True).stdout.strip()
+                  if out:
+                      dates.append(datetime.fromisoformat(out))
+              return max(dates) if dates else None
+          books = json.loads(Path('gallery/books.json').read_text(encoding='utf-8'))
+          if isinstance(books, dict):
+              books = books.get('books', [])
+          manifest = {}
+          edition_pages = 0
+          hall_cards = 0
+          rows = []
+          for book in books:
+              bid = book.get('id')
+              lang = book.get('language') or book.get('lang') or 'en'
+              if not bid:
+                  continue
+              candidates = [f'sources/{bid}/book_{lang}.md']
+              if bid == 'open-state':
+                  candidates += [str(p) for p in Path('books/ideas/open-state').glob(f'*{lang}*.md')]
+              candidates += [s.lstrip('/') for s in strings(book.get('files', {})) if s.endswith(('.md', '.pdf', '.epub'))]
+              changed = last_change(candidates)
+              if changed is None:
+                  print(f'::warning::No git history found for {bid} ({lang}); timestamp skipped')
+                  continue
+              utc = changed.astimezone(timezone.utc)
+              stamp = utc.strftime('%Y-%m-%d %H:%M UTC')
+              label = 'Обновлено' if lang == 'ru' else 'Last updated'
+              snippet = f'<p class="book-updated" data-book="{bid}" data-lang="{lang}">{label}: <time datetime="{utc.isoformat()}">{stamp}</time></p>'
+              manifest[f'{bid}/{lang}'] = utc.isoformat()
+              rows.append(f'| {bid} | {lang} | {stamp} |')
+              page = Path(f'_site/editions/{bid}/{lang}/index.html')
+              if page.exists():
+                  html = page.read_text(encoding='utf-8')
+                  if 'book-updated' not in html:
+                      if '</h1>' in html:
+                          html = html.replace('</h1>', '</h1>' + snippet, 1)
+                      elif '</main>' in html:
+                          html = html.replace('</main>', snippet + '</main>', 1)
+                      else:
+                          html = html.replace('</body>', snippet + '</body>', 1)
+                      page.write_text(html, encoding='utf-8')
+                      edition_pages += 1
+              hall = Path('_site/ru/index.html' if lang == 'ru' else '_site/index.html')
+              if hall.exists():
+                  html = hall.read_text(encoding='utf-8')
+                  pattern = re.compile(r'(<article[^>]*\bid="' + re.escape(bid) + r'"[^>]*>)(.*?)(</article>)', re.S)
+                  def add_card(m):
+                      global hall_cards
+                      if f'data-book="{bid}"' in m.group(2):
+                          return m.group(0)
+                      hall_cards += 1
+                      return m.group(1) + m.group(2) + snippet + m.group(3)
+                  html = pattern.sub(add_card, html, count=1)
+                  hall.write_text(html, encoding='utf-8')
+          Path('_site/book-updated.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+          print(f'Timestamps added: {edition_pages} edition pages, {hall_cards} hall cards, {len(manifest)} books')
+          for row in rows:
+              print(row)
+          summary = os.environ.get('GITHUB_STEP_SUMMARY')
+          if summary:
+              with open(summary, 'a', encoding='utf-8') as f:
+                  f.write('\n## Book updated timestamps\n| Book | Language | Last changed |\n|---|---|---|\n' + '\n'.join(rows) + f'\n\nEdition pages stamped: {edition_pages}; hall cards stamped: {hall_cards}.\n')
+          if edition_pages == 0 or hall_cards == 0:
+              raise SystemExit('Timestamp injection failed: no edition pages or hall cards were stamped')
+          PY
+          test -f _site/index.html
+          test -f _site/book-updated.json
+          grep -r -l 'book-updated' _site --include='*.html' | sort
+          echo "HTML pages with timestamps: $(grep -r -l 'book-updated' _site --include='*.html' | wc -l)"
+      - name: Configure GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        uses: actions/configure-pages@v5
+      - name: Upload site with timestamps
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy site with timestamps to GitHub Pages
+        if: github.ref == 'refs/heads/main'
+        id: deployment
+        uses: actions/deploy-pages@v4
