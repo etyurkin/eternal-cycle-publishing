@@ -33,11 +33,12 @@ jobs:
           failures=0
           built=0
           shopt -s nullglob
-          for src in sources/*.md books/ideas/open-state/*.md; do
+          for src in sources/*/book_*.md sources/*.md books/ideas/open-state/*.md; do
             base="$(basename "$src" .md)"
             [ "$base" = "README" ] && continue
             case "$src" in
               books/ideas/open-state/*) prefix="open-state-" ;;
+              sources/*/*) prefix="$(basename "$(dirname "$src")")-" ;;
               *) prefix="" ;;
             esac
             echo "::group::$src"
@@ -63,7 +64,7 @@ jobs:
           done
           echo "Built files: $built; failures: $failures" >> "$GITHUB_STEP_SUMMARY"
           ls -lh dist >> "$GITHUB_STEP_SUMMARY" || true
-          [ "$failures" -eq 0 ]
+          [ "$built" -gt 0 ] && [ "$failures" -eq 0 ]
       - name: Check build quality
         if: always()
         shell: bash
