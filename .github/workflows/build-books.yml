@@ -1,0 +1,95 @@
+name: Build books (PDF and EPUB)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "sources/**/*.md"
+      - "books/ideas/open-state/**/*.md"
+      - ".github/workflows/build-books.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build PDF and EPUB with Pandoc/XeLaTeX
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Install Pandoc and XeLaTeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-dejavu fonts-noto-core lmodern poppler-utils file unzip
+          pandoc --version | head -1
+          xelatex --version | head -1
+      - name: Build PDF and EPUB from Markdown sources
+        shell: bash
+        run: |
+          set -u
+          mkdir -p dist build-logs
+          failures=0
+          built=0
+          shopt -s nullglob
+          for src in sources/*.md books/ideas/open-state/*.md; do
+            base="$(basename "$src" .md)"
+            [ "$base" = "README" ] && continue
+            case "$src" in
+              books/ideas/open-state/*) prefix="open-state-" ;;
+              *) prefix="" ;;
+            esac
+            echo "::group::$src"
+            for fmt in pdf epub; do
+              out="dist/${prefix}${base}.${fmt}"
+              log="build-logs/${prefix}${base}.${fmt}.log"
+              if [ "$fmt" = "pdf" ]; then
+                pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):." --pdf-engine=xelatex --toc --toc-depth=2 -V geometry:margin=2.5cm -V mainfont="DejaVu Serif" -V sansfont="DejaVu Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true -o "$out" >"$log" 2>&1
+              else
+                pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):." --toc --toc-depth=2 -o "$out" >"$log" 2>&1
+              fi
+              status=$?
+              cat "$log"
+              if [ "$status" -ne 0 ] || [ ! -s "$out" ]; then
+                echo "::error file=$src::Failed to build $out (exit $status); see build-logs artifact"
+                failures=$((failures + 1))
+              else
+                built=$((built + 1))
+                ls -lh "$out"
+              fi
+            done
+            echo "::endgroup::"
+          done
+          echo "Built files: $built; failures: $failures" >> "$GITHUB_STEP_SUMMARY"
+          ls -lh dist >> "$GITHUB_STEP_SUMMARY" || true
+          [ "$failures" -eq 0 ]
+      - name: Check build quality
+        if: always()
+        shell: bash
+        run: |
+          set -u
+          bad=0
+          shopt -s nullglob
+          for f in dist/*.pdf; do
+            echo "== $f"
+            file "$f"
+            pdfinfo "$f" | grep -E '^(Pages|Page size|File size):' || bad=1
+            pdftotext "$f" - 2>/dev/null | head -c 500
+            echo
+          done
+          for f in dist/*.epub; do
+            echo "== $f"
+            file "$f"
+            unzip -t "$f" | tail -1 || bad=1
+          done
+          exit "$bad"
+      - name: Upload PDF, EPUB and build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: books-pdf-epub
+          path: |
+            dist/**
+            build-logs/**
+          if-no-files-found: warn
