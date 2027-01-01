@@ -906,6 +906,18 @@ By what right is the absence of a muffler on motorcycles still allowed? It is co
 
 Whoever does not sleep and drives at night must have mufflers, so as not to disturb people's sleep. One person's freedom ends where another's sleep begins.
 
+## Chapter 23. Storage for People's Things
+
+In the Open State, moving is supported by the state. Then why not make storage available to citizens for a small price, run by a state company?
+
+Today private storage is controlled by nobody. A person rents a box, and nobody knows what is inside. It could be drugs, cash, valuables, anything, with no supervision at all. Walking those labyrinths is eerie even with your own people: behind every door, the unknown.
+
+In state storage, a person deposits property against an inventory, like a safe deposit box. The inventory is certified, and with that inventory he comes back and receives his things when he needs them. This also helps in case of theft: the property is recorded, it cannot be quietly carried away.
+
+Personal and state life are clearly separated here, as in the device with two lives: a personal life and a state life. The inventory belongs to the person; the state only keeps the box and answers for it. Without a court, the inventory is opened to no one.
+
+This way we know what is kept in every cell, and we close off the illegal business of storing drugs and valuables in unsupervised containers.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.
