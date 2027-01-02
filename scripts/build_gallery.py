@@ -130,7 +130,10 @@ def render(lang,books,source,base,detail=None,reading=None):
   if b.get('source_only'):
    links.append(f'<a href="{esc(b["source_url"])}">{ui['source']}</a>')
   for ext,path in b['files'].items():
-   size=b.get('file_sizes',{}).get(ext) or safe(source,path).stat().st_size/1024/1024
+   size=b.get('file_sizes',{}).get(ext)
+   if not size:
+    try:size=safe(source,path).stat().st_size/1024/1024
+    except ValueError:size=0.0  # generated reader, size set during build()
    name=ui['pdf'] if ext=='pdf' else ext.upper()
    links.append(f'<a href="{esc(base+quote(path))}"'+(' download' if ext!='pdf' else '')+f' aria-label="{esc(name+": "+b["title"])}">{name}<small>{size:.1f} MB</small></a>')
   format_note=ui['epub']
