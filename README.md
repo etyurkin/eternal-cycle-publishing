@@ -1,4 +1,4 @@
-# Eternal Cycle Publishing · Вечный цикл
+# Eternal Cycle Publishing · Издательство Вечный Цикл
 
 **[Open the book gallery →](https://etyurkin.github.io/eternal-cycle-publishing/) · [Открыть книжную галерею →](https://etyurkin.github.io/eternal-cycle-publishing/ru/)**
 
