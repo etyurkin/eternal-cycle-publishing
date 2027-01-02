@@ -30,7 +30,7 @@ class GalleryTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    out=Path(d)/'site';expected=build(SOURCE,out,'/eternal-cycle-publishing/')
    data=json.loads((ROOT/'gallery/books.json').read_text())
-   self.assertEqual(expected,{str(p.relative_to(out)) for p in out.rglob('*') if p.is_file()});self.assertEqual(len(expected),sum(len(b["files"])+2 for b in data)+47)  # halls, reading, css, nojekyll, 38 FR/ES+Open State source pages
+   self.assertEqual(expected,{str(p.relative_to(out)) for p in out.rglob('*') if p.is_file()});self.assertEqual(len(expected),sum(len(b["files"])+2 for b in data)+55)  # halls, reading, css, nojekyll, 38 FR/ES+Open State source pages, 8 Open State PDF/EPUB readers
    for language,rel in (('en','index.html'),('en','en/index.html'),('ru','ru/index.html'),('fr','fr/index.html'),('es','es/index.html')):
     count=sum(b['language']==language for b in data)
     text=(out/rel).read_text();self.assertIn(f'<html lang="{language}">',text)
@@ -177,3 +177,4 @@ class GalleryTests(unittest.TestCase):
   b=copy.deepcopy(json.loads((ROOT/'gallery/books.json').read_text())[0]);b['description_source']['epub']='unapproved.epub'
   with self.assertRaisesRegex(ValueError,'provenance differs'):verify_provenance(SOURCE,b)
 if __name__=='__main__':unittest.main()
+

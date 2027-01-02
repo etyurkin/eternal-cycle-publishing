@@ -5,6 +5,7 @@ import argparse,json,shutil,html,hashlib,zipfile,subprocess,datetime
 from urllib.parse import quote
 from catalog_common import load_catalog
 import recommendations
+import open_state_readers
 ROOT=Path(__file__).resolve().parents[1]
 def esc(v):return html.escape(str(v),quote=True)
 def safe(root,rel):
@@ -45,19 +46,19 @@ def open_state_cards():
  return [
   {'id':'open-state','language':'en','title':'Open State','note':'Essays & ideas',
    'description':'The state as a living organism: live as you wish within the boundaries of others, with a right to the internet and your own AI.',
-   'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_EN.md',
+   'cover':'','files':{'pdf':'downloads/open-state/Open_State_EN.pdf','epub':'downloads/open-state/Open_State_EN.epub'},'source_only':True,'source_url':base+'Open_State_EN.md',
    'source_path':'books/ideas/open-state/Open_State_EN.md'},
   {'id':'open-state','language':'ru','title':'Открытое Государство','note':'Эссе и идеи',
    'description':'Государство как живой организм: живи как хочешь в границах других, с правом на интернет и собственный ИИ.',
-   'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_RU.md',
+   'cover':'','files':{'pdf':'downloads/open-state/Open_State_RU.pdf','epub':'downloads/open-state/Open_State_RU.epub'},'source_only':True,'source_url':base+'Open_State_RU.md',
    'source_path':'books/ideas/open-state/Open_State_RU.md'},
   {'id':'open-state','language':'fr','title':'État Ouvert','note':'Essais et idées',
    'description':"L'État comme organisme vivant : vivez comme vous voulez dans les limites des autres, avec un droit à internet et à votre propre IA.",
-   'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_FR.md',
+   'cover':'','files':{'pdf':'downloads/open-state/Open_State_FR.pdf','epub':'downloads/open-state/Open_State_FR.epub'},'source_only':True,'source_url':base+'Open_State_FR.md',
    'source_path':'books/ideas/open-state/Open_State_FR.md'},
   {'id':'open-state','language':'es','title':'Estado Abierto','note':'Ensayos e ideas',
    'description':'El Estado como organismo vivo: vive como quieras dentro de los límites de los demás, con derecho a internet y a tu propia IA.',
-   'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_ES.md',
+   'cover':'','files':{'pdf':'downloads/open-state/Open_State_ES.pdf','epub':'downloads/open-state/Open_State_ES.epub'},'source_only':True,'source_url':base+'Open_State_ES.md',
    'source_path':'books/ideas/open-state/Open_State_ES.md'}]
 def source_cards(catalog):
  """FR/ES parallel originals are published from Markdown source, like Open State."""
@@ -129,13 +130,13 @@ def render(lang,books,source,base,detail=None,reading=None):
   if b.get('source_only'):
    links.append(f'<a href="{esc(b["source_url"])}">{ui['source']}</a>')
   for ext,path in b['files'].items():
-   size=safe(source,path).stat().st_size/1024/1024
+   size=b.get('file_sizes',{}).get(ext) or safe(source,path).stat().st_size/1024/1024
    name=ui['pdf'] if ext=='pdf' else ext.upper()
    links.append(f'<a href="{esc(base+quote(path))}"'+(' download' if ext!='pdf' else '')+f' aria-label="{esc(name+": "+b["title"])}">{name}<small>{size:.1f} MB</small></a>')
   format_note=ui['epub']
   if 'zip' in b['files']:format_note+=ui['zip']
   page_url=base+book_page(b).removesuffix('index.html')
-  cover_url=(b['source_url'] if b.get('source_only') else base+quote(b['files']['pdf'])) if detail else page_url
+  cover_url=(base+quote(b['files']['pdf']) if b.get('files') else b['source_url']) if detail else page_url
   more='' if detail else f'<p><a href="{esc(page_url)}">{ui['page']}</a></p>'
   updated_line=f'<p class="book-updated">{ui['updated']}: <time datetime="{esc(b.get("updated",""))}">{esc(b.get("updated","")[:10])}</time></p>' if b.get('updated') else ''
   cards.append(f'''<article class="book" id="{esc(b['id'])}" data-updated="{esc(b.get('updated',''))}" data-title="{esc(b['title'])}"><figure class="frame"><a href="{esc(cover_url)}" aria-label="{esc(ui['read']+b['title'])}">{f'<img src="{esc(base+b["cover"])}" alt="{esc(ui['cover']+b["title"])}" width="660" height="990" loading="lazy" decoding="async">' if b.get('cover') else f'<span class="cover-text">{esc(b["title"])}</span>'}</a></figure><div><p class="index">{i:02d} / {esc(b['note'])}</p><h3>{esc(b['title'])}</h3><p class="description">{esc(b['description'])}</p><div class="downloads">{''.join(links)}</div>{updated_line}<p class="format-note">{format_note}</p>{more}</div></article>''')
@@ -205,7 +206,8 @@ def build(source,output,base):
  if pairs!=expected_pairs:raise ValueError('Gallery must represent every approved language edition')
  reading=recommendations.load(ROOT/'gallery/recommendations.json')
  reading_pages={lang:path+'index.html' for lang,path in recommendations.PATHS.items()}
- expected=set(copies)|set(reading_pages.values())|{'index.html','en/index.html','ru/index.html','fr/index.html','es/index.html','.nojekyll'}|{book_page(b) for b in all_books}
+ generated={path for b in extra if b['id']=='open-state' for path in b['files'].values()}
+ expected=set(copies)|generated|set(reading_pages.values())|{'index.html','en/index.html','ru/index.html','fr/index.html','es/index.html','.nojekyll'}|{book_page(b) for b in all_books}
  if output.exists():
   if any(p.is_symlink() for p in output.rglob('*')):raise ValueError('Symlink inside output')
   extras={str(p.relative_to(output)) for p in output.rglob('*') if p.is_file()}-expected
@@ -214,6 +216,14 @@ def build(source,output,base):
   dest=output/rel;dest.parent.mkdir(parents=True,exist_ok=True)
   if dest.is_symlink():raise ValueError('Symlink output')
   shutil.copyfile(src,dest)
+ for b in extra:
+  if b['id']!='open-state':continue
+  pdf,epub=open_state_readers.readers(b['title'],b['language'],safe(source,b['source_path']).read_text(encoding='utf-8'))
+  b['file_sizes']={}
+  for ext,data in (('pdf',pdf),('epub',epub)):
+   dest=output/b['files'][ext];dest.parent.mkdir(parents=True,exist_ok=True)
+   if dest.is_symlink():raise ValueError('Symlink output')
+   dest.write_bytes(data);b['file_sizes'][ext]=len(data)/1024/1024
  # Retain /en/ as an English alias for previously shared links.
  for lang,rel in [('en','index.html'),('en','en/index.html'),('ru','ru/index.html'),('fr','fr/index.html'),('es','es/index.html')]:
   target=output/rel;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(render(lang,all_books,source,base),encoding='utf-8')
@@ -226,3 +236,4 @@ def build(source,output,base):
  return expected
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--source',type=Path,default=ROOT);parser.add_argument('--output',type=Path,default=ROOT/'_site');parser.add_argument('--base',default='/eternal-cycle-publishing/');a=parser.parse_args();build(a.source,a.output,a.base)
+

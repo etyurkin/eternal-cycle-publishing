@@ -64,7 +64,7 @@ class PagesArtifactTests(unittest.TestCase):
             details |= {'editions/open-state/'+lang+'/index.html' for lang in ('en','ru','fr','es')}
             catalog=json.loads((ROOT/'catalog.json').read_text())
             details |= {'editions/'+b['id']+'/'+lang+'/index.html' for b in catalog['books'] if 'title_fr' in b for lang in ('fr','es')}
-            self.assertEqual(len(after), 125 + len(details))
+            self.assertEqual(len(after), 133 + len(details))
             self.assertTrue(details.issubset(after))
             for rel in set(after) - set(PAGES) - details:
                 self.assertEqual(after[rel], before[rel])
@@ -162,3 +162,4 @@ class PagesArtifactTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
