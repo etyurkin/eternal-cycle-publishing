@@ -23,7 +23,7 @@ Eternal Cycle Publishing is an independent bilingual publishing project spanning
 
 **Founder and publisher:** Evgeniy Tyurkin. Software engineer, writer, musician, and founder of Intent Machines Limited, based in Toronto. [LinkedIn](https://www.linkedin.com/in/etyurkin) · [GitHub](https://github.com/etyurkin).
 """
-INTRO_RU = """# Издательство «Вечный цикл» ✨
+INTRO_RU = """# Издательство Вечный Цикл ✨
 
 **Машины ограничены. Любопытство не обязано быть ограниченным.**
 
@@ -72,14 +72,14 @@ def readme_texts(catalog, selected):
         counts_ru = f"Ниже доступны {works} произведений в {len(books)} томах, включая оба тома «Семи королей». Для каждого указанного языка доступны PDF и EPUB. ZIP-комплекты доступны только там, где указана ссылка."
         history_en = history_en.replace("and each ZIP contains", "and each available ZIP contains")
         history_ru = history_ru.replace("а ZIP содержит", "а доступный ZIP содержит")
-    root = ["# Eternal Cycle Publishing · Вечный цикл", "", FRONT_DOOR, "", INTRO_EN.rstrip(), "", NAV, "", "## Download books · Скачать книги", "", counts_en, counts_ru, ""]
+    root = ["# Eternal Cycle Publishing · Издательство Вечный Цикл", "", FRONT_DOOR, "", INTRO_EN.rstrip(), "", NAV, "", "## Download books · Скачать книги", "", counts_en, counts_ru, ""]
     for book in books:
         root.extend(book_lines(catalog, book, selected))
     root.extend(["### Publication notes · Состояние изданий", "", "- " + NOTE_EN, "- " + NOTE_RU, "", history_en, "", LEGAL_EN, "", "---", "", INTRO_RU.rstrip(), "", NAV, "", history_ru, "", LEGAL_RU, ""])
     result = {Path("README.md"): "\n".join(root)}
     for display in ("en", "ru"):
         english = display == "en"
-        title = "# Eternal Cycle Publishing · Book Catalogue" if english else "# Издательство «Вечный цикл» · Каталог книг"
+        title = "# Eternal Cycle Publishing · Book Catalogue" if english else "# Издательство Вечный Цикл · Каталог книг"
         lines = [title, "", FRONT_DOOR, "", NAV, "", counts_en if english else counts_ru, "", history_en if english else history_ru, ""]
         for category in catalog["categories"]:
             grouped = [book for book in books if book["category"] == category["id"]]

@@ -118,7 +118,10 @@ def validate_tree(root, selected, require_zips=False):
     readers = {p for row in selected for p in row["readers"].values()}
     archives = {row["archive"] for row in selected if row["archive"] is not None}
     expected = readers | archives
+    # Markdown source books published from source (not reader editions):
+    source_dirs = {Path("books/ideas/open-state")}
     allowed_dirs = {p for f in expected for p in f.parents if p != Path(".")}
+    allowed_dirs |= {p for d in source_dirs for p in (d, *d.parents) if p != Path(".")}
     books = root / "books"
     if not books.is_dir() or books.is_symlink():
         raise ValueError("Missing or unsafe books directory")
@@ -128,7 +131,8 @@ def validate_tree(root, selected, require_zips=False):
             raise ValueError("Symlink is forbidden: " + relative.as_posix())
         if path.is_dir() and relative not in allowed_dirs:
             raise ValueError("Unexpected/legacy book directory: " + relative.as_posix())
-        if path.is_file() and relative not in expected:
+        if path.is_file() and relative not in expected and not (
+                relative.parent in source_dirs and relative.suffix == ".md"):
             raise ValueError("Unexpected/unapproved public file: " + relative.as_posix())
     for relative in readers | (archives if require_zips else set()):
         if not (root / relative).is_file():
