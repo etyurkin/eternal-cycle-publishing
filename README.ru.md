@@ -1,4 +1,4 @@
-# Издательство «Вечный цикл» · Каталог книг
+# Издательство Вечный Цикл · Каталог книг
 
 **[Open the book gallery →](https://etyurkin.github.io/eternal-cycle-publishing/) · [Открыть книжную галерею →](https://etyurkin.github.io/eternal-cycle-publishing/ru/)**
 
