@@ -47,19 +47,37 @@ def open_state_cards():
    'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_RU.md',
    'source_path':'books/ideas/open-state/Open_State_RU.md'}]
 
+_history_ready=set()
+def ensure_full_history(source):
+ # CI checkouts are shallow (fetch-depth=1): git log then reports the HEAD
+ # date for every path, so all books look updated on the same day and date
+ # sorting does nothing. Fetch the rest of the history once, best effort.
+ key=str(source)
+ if key in _history_ready:return
+ _history_ready.add(key)
+ try:
+  shallow=subprocess.run(['git','-C',key,'rev-parse','--is-shallow-repository'],
+                         capture_output=True,text=True,timeout=30).stdout.strip()
+  if shallow=='true':
+   subprocess.run(['git','-C',key,'fetch','--unshallow','--quiet'],
+                  capture_output=True,text=True,timeout=300)
+ except Exception:pass
+
 def last_modified(source,b):
  paths=list(b.get('files',{}).values())
  paths.append(f"sources/{b['id']}/book_{b['language']}.md")
  if b.get('source_path'):paths.append(b['source_path'])
+ ensure_full_history(source)
  try:
-  out=subprocess.run(['git','-C',str(source),'log','-1','--format=%cs','--']+paths,
+  out=subprocess.run(['git','-C',str(source),'log','-1','--format=%ct','--']+paths,
                      capture_output=True,text=True,timeout=30).stdout.strip()
-  if out:return out
+  if out:
+   return datetime.datetime.fromtimestamp(int(out),datetime.timezone.utc).isoformat(timespec='seconds')
  except Exception:pass
  dates=[]
  for rel in paths:
   f=Path(source)/rel
-  if f.is_file():dates.append(datetime.date.fromtimestamp(f.stat().st_mtime).isoformat())
+  if f.is_file():dates.append(datetime.datetime.fromtimestamp(f.stat().st_mtime,datetime.timezone.utc).isoformat(timespec='seconds'))
  return max(dates) if dates else ''
 
 def book_page(b):
@@ -85,7 +103,7 @@ def render(lang,books,source,base,detail=None,reading=None):
   page_url=base+book_page(b).removesuffix('index.html')
   cover_url=(b['source_url'] if b.get('source_only') else base+quote(b['files']['pdf'])) if detail else page_url
   more='' if detail else f'<p><a href="{esc(page_url)}">{"Страница книги" if ru else "Book page"}</a></p>'
-  updated_line=f'<p class="book-updated">{"Обновлено" if ru else "Last updated"}: <time datetime="{esc(b.get("updated",""))}">{esc(b.get("updated",""))}</time></p>' if b.get('updated') else ''
+  updated_line=f'<p class="book-updated">{"Обновлено" if ru else "Last updated"}: <time datetime="{esc(b.get("updated",""))}">{esc(b.get("updated","")[:10])}</time></p>' if b.get('updated') else ''
   cards.append(f'''<article class="book" id="{esc(b['id'])}" data-updated="{esc(b.get('updated',''))}" data-title="{esc(b['title'])}"><figure class="frame"><a href="{esc(cover_url)}" aria-label="{esc(('Читать: ' if ru else 'Read: ')+b['title'])}">{f'<img src="{esc(base+b["cover"])}" alt="{esc(("Обложка: " if ru else "Cover: ")+b["title"])}" width="660" height="990" loading="lazy" decoding="async">' if b.get('cover') else f'<span class="cover-text">{esc(b["title"])}</span>'}</a></figure><div><p class="index">{i:02d} / {esc(b['note'])}</p><h3>{esc(b['title'])}</h3><p class="description">{esc(b['description'])}</p><div class="downloads">{''.join(links)}</div>{updated_line}<p class="format-note">{format_note}</p>{more}</div></article>''')
  canonical=base+book_page(detail).removesuffix('index.html') if detail else base+('ru/' if ru else '')
  if detail:
