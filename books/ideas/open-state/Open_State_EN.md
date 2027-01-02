@@ -1104,6 +1104,20 @@ Open history protects both the author and the reader. You do not have to take an
 
 Roots give a person strength. Eight returned hours give them time. Open history gives them truth. On these three things stands a home you can live in.
 
+## Chapter 37. The Village, the Priest, and the Button Upward
+
+A state does not have to be big and far away. It can begin with a village of seven people, or with a street where everyone knows each other. Such a village is a cell of society. People live side by side, they have a home, a church or another shared place, and each person does their work.
+
+The priest in such a village is not a person appointed from above. He is a person from the people, someone they trust. He became a priest not by order, but by trust. You can come to him even at night and say: sorry for the late hour, one thought is troubling me, let us talk. This is not only confession of sins. It is a conversation about pain, longing, an idea, or how to make life better.
+
+The priest does not reveal a person's secret. But he can gather the intention without a name: what people dislike, what worries them, what they want to fix. This signal goes upward — from the village to local government and further, if needed.
+
+The local official is the first line of help. He asks: can I solve this here, on the spot? If yes, he solves it and answers people on time. If not — he lacks authority or money, or it belongs to another level — the system helps him. He presses one button, and the request goes higher with a number, a deadline, and the name of the person responsible. The official does not have to guess whom to write to. The system knows the road and makes sure the answer arrives on time.
+
+Every person has the right to tell their part in a matter in their own words. If someone made themselves look a little better, but it did not change the decision and brought them no money or privilege, that is a human weakness. It can be forgiven. But if a lie is used for profit, power, or privilege, that is harm to people. Such a lie is punished by law, openly and on evidence.
+
+Freedom, transparency, and responsibility are needed not only by the state. They are needed by every resident. A village stands on trust, a state stands on three rules, and a person's signal always reaches the place where it can be heard.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.

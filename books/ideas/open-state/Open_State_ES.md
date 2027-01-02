@@ -1104,6 +1104,20 @@ La historia abierta protege al autor y al lector. No hay que creer a nadie por s
 
 Las raíces dan fuerza. Ocho horas devueltas dan tiempo. La historia abierta da verdad. Sobre estas tres cosas se sostiene una casa donde se puede vivir.
 
+## Capítulo 37. La aldea, el sacerdote y el botón hacia arriba
+
+Un Estado no tiene que ser grande y lejano. Puede empezar con una aldea de siete personas, o con una calle donde todos se conocen. Una aldea así es una célula de la sociedad. La gente vive lado a lado, tiene una casa, una iglesia u otro lugar común, y cada persona hace su trabajo.
+
+El sacerdote de una aldea así no es una persona nombrada desde arriba. Es una persona del pueblo, en quien se confía. Se hizo sacerdote no por orden, sino por confianza. Se puede ir a su casa incluso de noche y decir: perdón por la hora tardía, un pensamiento me atormenta, hablemos. No es solo la confesión de los pecados. Es una conversación sobre el dolor, la añoranza, una idea, o sobre cómo hacer la vida mejor.
+
+El sacerdote no revela el secreto de una persona. Pero puede recoger la intención sin nombre: lo que a la gente no le gusta, lo que le preocupa, lo que quiere corregir. Esa señal sube — de la aldea al gobierno local y más lejos, si hace falta.
+
+El funcionario local es la primera línea de ayuda. Se pregunta: ¿puedo resolver esto aquí, en el lugar? Si sí, lo resuelve y responde a la gente a tiempo. Si no — le falta autoridad o dinero, o es un asunto de otro nivel — el sistema lo ayuda. Aprieta un solo botón, y la solicitud sube con un número, un plazo y el nombre de la persona responsable. El funcionario no tiene que adivinar a quién escribir. El sistema conoce el camino y cuida que la respuesta llegue a tiempo.
+
+Cada persona tiene derecho a contar su papel en un asunto con sus propias palabras. Si alguien se embelleció un poco, pero eso no cambió la decisión y no le trajo dinero ni privilegios, es una debilidad humana. Se puede perdonar. Pero si una mentira se usa para ganancia, poder o privilegios, eso es daño a la gente. Una mentira así se castiga por ley, abiertamente y con pruebas.
+
+La libertad, la transparencia y la responsabilidad no las necesita solo el Estado. Las necesita cada habitante. Una aldea se sostiene en la confianza, un Estado se sostiene en tres reglas, y la señal de una persona siempre llega al lugar donde puede ser escuchada.
+
 ## Final. ¿Has leído el libro?
 
 La respuesta a la pregunta del libro es simple: ¿has leído el libro? Si no, por favor léelo, y luego haz tus preguntas. Y preferiblemente después de entender lo que has leído.

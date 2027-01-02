@@ -1104,6 +1104,20 @@ L'histoire ouverte protège l'auteur et le lecteur. Il ne faut croire personne s
 
 Les racines donnent la force. Huit heures rendues donnent le temps. L'histoire ouverte donne la vérité. Sur ces trois choses tient une maison où l'on peut vivre.
 
+## Chapitre 37. Le village, le prêtre et le bouton vers le haut
+
+Un État n'a pas besoin d'être grand et lointain. Il peut commencer par un village de sept personnes, ou par une rue où tout le monde se connaît. Un tel village est une cellule de la société. Les gens vivent côte à côte, ils ont une maison, une église ou un autre lieu commun, et chacun fait son travail.
+
+Le prêtre d'un tel village n'est pas une personne nommée d'en haut. C'est un homme du peuple, en qui l'on a confiance. Il est devenu prêtre non par ordre, mais par confiance. On peut venir chez lui même la nuit et dire : pardon pour l'heure tardive, une pensée me tourmente, parlons-en. Ce n'est pas seulement la confession des péchés. C'est une conversation sur la douleur, le manque, une idée, ou sur la façon de rendre la vie meilleure.
+
+Le prêtre ne révèle pas le secret d'une personne. Mais il peut recueillir l'intention sans nom : ce que les gens n'aiment pas, ce qui les inquiète, ce qu'ils veulent corriger. Ce signal monte — du village vers l'administration locale, et plus loin si nécessaire.
+
+Le fonctionnaire local est la première ligne d'aide. Il se demande : puis-je régler cela ici, sur place ? Si oui, il le règle et répond aux gens à temps. Si non — il lui manque le pouvoir ou l'argent, ou c'est une question d'un autre niveau — le système l'aide. Il appuie sur un seul bouton, et la demande monte avec un numéro, un délai et le nom de la personne responsable. Le fonctionnaire n'a pas à deviner à qui écrire. Le système connaît la route et veille à ce que la réponse arrive à temps.
+
+Chaque personne a le droit de raconter son rôle dans une affaire avec ses propres mots. Si quelqu'un s'est un peu embelli, mais que cela n'a pas changé la décision et ne lui a apporté ni argent ni privilège, c'est une faiblesse humaine. On peut la pardonner. Mais si un mensonge sert au profit, au pouvoir ou aux privilèges, c'est un tort fait aux gens. Un tel mensonge est puni par la loi, ouvertement et sur preuves.
+
+La liberté, la transparence et la responsabilité ne sont pas nécessaires seulement à l'État. Elles sont nécessaires à chaque habitant. Un village tient par la confiance, un État tient par trois règles, et le signal d'une personne arrive toujours là où il peut être entendu.
+
 ## Finale. Avez-vous lu le livre ?
 
 La réponse à la question du livre est simple : avez-vous lu le livre ? Sinon, veuillez le lire, puis posez vos questions. Et de préférence après avoir compris ce que vous avez lu.
