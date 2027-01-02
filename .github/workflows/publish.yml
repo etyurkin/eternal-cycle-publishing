@@ -2,7 +2,13 @@ name: Auto-sync approved books and deploy gallery
 on:
   push:
     branches: [main]
+    paths-ignore:
+    - "README*.md"
+    - "**/README*.md"
   pull_request:
+    paths-ignore:
+      - "README*.md"
+      - "**/README*.md"
   workflow_dispatch:
 
 permissions:
