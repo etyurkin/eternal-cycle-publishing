@@ -918,6 +918,58 @@ Personal and state life are clearly separated here, as in the device with two li
 
 This way we know what is kept in every cell, and we close off the illegal business of storing drugs and valuables in unsupervised containers.
 
+## Chapter 24. History With a Checksum
+
+The saying that history is written by the victors is an admission that we do not know history. Educated men at court wrote it. What the king said, how he saw events, is what the scribe wrote down. The result is mythology instead of history: one man invents feats that never happened, and we read them later and take them at face value. Hercules cleaned the stables — the story may have been real, only dressed up into an epic.
+
+In the Open State this must not happen. The history of the state and the people is written in the same open repository as the laws, with a history of changes. Every proposed change is checked by historians: facts, documents, dates and times. History is distributed among all the nodes of the network, like a distributed ledger that cannot be rewritten after the fact. Every version carries a checksum. Anyone who tries to change history quietly is seen at once, and that is a criminal offence, not an editorial correction.
+
+The open encyclopedia was a good idea: write down your knowledge, and it enters the common collection of human knowledge. But in political articles it became an instrument of propaganda. Moderators placed in their seats accept or reject edits and block or delay appeals. An ordinary person opens a page, receives false information, and brings it into conversation. Openness without a verifiable history of changes turns into a court with scribes, only the scribes are now called moderators.
+
+That is why in the Open State every edit has an author, a date, a reason, and the previous version beside it. People argue not with a retelling, but with a document. History cannot be won; it can only be checked.
+
+## Chapter 25. Direct Contact Without Intermediaries
+
+The main disease of the present state is not power, but the gap between the people and the decision. A party lives on that gap. It promises to carry upward what a person could say himself, and brings down an answer for which nobody is responsible.
+
+In the Open State, contact is direct. A person's request receives a number, a date, and a person responsible. The deadline for an answer is visible. The decision is visible with figures: who decided, when, on what grounds, and what happens next. No party speaks in the name of the people; the person speaks himself, and the state must answer him, not his representative.
+
+Such contact scales. A small country can begin with a few cells; a large one uses the same cells, only more of them. The graph grows no higher than three levels, so the size of a country does not turn into centralization. Russia, Canada, or a small island state are built the same way: a cell, a council of cells, and a council that decides for all, with the history of every decision open.
+
+Political parties are not banned by this. They simply lose the job of intermediary. A party may argue, propose and persuade, but it may not stand between a person and the state and charge for passage.
+
+## Chapter 26. The Library Inside the House
+
+The books of the Open State do not sit on someone else's server that will be switched off tomorrow. The library is built into the operating system of the house and works without a network. When the system is assembled, the books are taken from the open repository: this book, the survival books, medicine, laws, and fairy tales for children. The latest version arrives in the house together with the system update.
+
+The house assistant knows the contents of the library. A question about medicine, childbirth, the law, or a repair is taken from the book at once, in the person's own language, without a request to someone else's cloud. Indexing during assembly is checked by checksums: one chapter changed — one chapter is re-read, not the whole library. Time and resources are saved, and knowledge stays at home.
+
+A reader may propose a chapter of his own. He wrote what he knows better than others, sent a proposed change, the author read it, discussed it with the assistant, and accepted it with small corrections, or answered why the chapter does not fit. On common agreement a new edition of the book is published, and every subscriber receives a notice: the book has been updated, here is what changed. The library application downloads the new edition itself and shows a short summary of the changes from the commit history.
+
+So a book stops being a monument and becomes a living organism, like the state itself. It is not reissued once in ten years; it grows by one honest chapter at a time.
+
+## Chapter 27. Medicine Without Fear
+
+People come to a hospital not only because they are ill. They come because they are afraid and do not know what is happening to them. The state must treat both the illness and the fear, but with different means.
+
+The house assistant knows the medical library and, with the person's consent, the readings of his watch: pulse, blood pressure, temperature, sleep. The person describes the symptoms in his own words. The assistant explains what this most likely means, what to do step by step and in what order, and when immediate help is needed. If the situation is not critical, it asks: "I am ready to do this for you. Do you give your consent?" The person says yes — and the order for medicine is placed with delivery to the door, with instructions on how often and when to take it, and with reminders. The sick person does not walk around the city infecting people.
+
+If the symptoms are dangerous, the assistant does not talk him into enduring. It calls for help and passes the doctors a chronology: when it began, what the watch measured, what the person has already taken. The doctor receives facts, not a frightened retelling.
+
+The hospital is not abolished by this. Whoever wants to come himself, comes; there is nothing wrong with that. But the load falls: simple illnesses are treated at home, and the hospital deals with those who truly need it. Fear is treated with explanation, illness with medicine at the door, and responsibility for the decision is recorded with the date and the person's consent.
+
+## Chapter 28. The Operating System of the House
+
+The Open State has its own operating system, and it lives in the person's house, not in a corporation. The local assistant is the core of the system. It knows the devices of the house, the periphery, and the rules, and it works without a subscription and without someone else's permission to switch it off with one press.
+
+Commands for a human are a crutch of the last century. The assistant does not type commands and does not press buttons in other people's programs; it calls the functions of the system directly through a security kernel that knows what it is allowed to do. Simple questions — weather, time, an alarm clock, the light, the calendar — are answered by a fast local program in the Clef language in milliseconds, without turning to the great mind. A complex question goes to the assistant, and its answer, if the question repeats for many people, becomes a new rule of the fast program. The system optimizes itself: ninety percent of life is memory and habit, ten percent is real thinking.
+
+The periphery is the senses of the house. Connect a coordinate receiver — the house knows where it is. Connect a radio — the house hears the neighbours' network. Connect a camera — the house sees the door. A device does not become a separate program with a separate owner; it becomes a new organ of one organism.
+
+The integrity of the system is checked by checksum. The nodes of the network exchange short confirmations: my system is the same as it was. A mismatch is a red flag, the node is disconnected, and it is investigated under the law who intervened and by what right. Updates move in waves: first a few nodes, then districts, then the whole country, with warning of the working time. A country never falls all at once because of one update.
+
+A person in this system has two lives, as in the storage of things: a personal life and a state life. The personal one is closed by his password and visible to nobody. The state one is open exactly as far as the person turns to the state. The assistant belongs to the person, its memory travels with him, and the humanity pill and the history of the house live in the core, not in an instruction someone can quietly rewrite.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.
