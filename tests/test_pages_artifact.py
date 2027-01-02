@@ -62,7 +62,9 @@ class PagesArtifactTests(unittest.TestCase):
             cards = json.loads((ROOT / 'gallery/books.json').read_text())
             details = {'editions/'+c['id']+'/'+c['language']+'/index.html' for c in cards}
             details |= {'editions/open-state/'+lang+'/index.html' for lang in ('en','ru','fr','es')}
-            self.assertEqual(len(after), 123 + len(details))
+            catalog=json.loads((ROOT/'catalog.json').read_text())
+            details |= {'editions/'+b['id']+'/'+lang+'/index.html' for b in catalog['books'] if 'title_fr' in b for lang in ('fr','es')}
+            self.assertEqual(len(after), 125 + len(details))
             self.assertTrue(details.issubset(after))
             for rel in set(after) - set(PAGES) - details:
                 self.assertEqual(after[rel], before[rel])
@@ -75,7 +77,7 @@ class PagesArtifactTests(unittest.TestCase):
             for rel in (*PAGES, *sorted(details)):
                 text = (site / rel).read_text()
                 self.assertIn('<span>Eternal Cycle Publishing</span>', text)
-                self.assertEqual(text.count('<article '), 1 if rel in details else 19)  # 18 editions + Open State
+                self.assertEqual(text.count('<article '), 1 if rel in details else 18 if rel in ('fr/index.html','es/index.html') else 19)  # FR/ES: 17 books + Open State; EN/RU: 18 + Open State
                 parser = Links()
                 parser.feed(text)
                 for url in parser.urls:
