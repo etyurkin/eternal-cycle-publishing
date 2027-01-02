@@ -21,9 +21,9 @@ for src in sources/*/book_*.md sources/*.md books/ideas/open-state/*.md; do
     out="dist/${prefix}${base}.${fmt}"
     log="build-logs/${prefix}${base}.${fmt}.log"
     if [ "$fmt" = "pdf" ]; then
-      pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):" --pdf-engine=xelatex --toc --toc-depth=2 -V geometry:margin=2.5cm -V mainfont="DejaVu Serif" -V sansfont="DejaVu Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true -o "$out" >"$log" 2>&1
+      pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):." --pdf-engine=xelatex --toc --toc-depth=2 -V geometry:margin=2.5cm -V mainfont="DejaVu Serif" -V sansfont="DejaVu Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true -o "$out" >"$log" 2>&1
     else
-      pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):" --toc --toc-depth=2 -o "$out" >"$log" 2>&1
+      pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):." --toc --toc-depth=2 -o "$out" >"$log" 2>&1
     fi
     status=$?
     cat "$log"
