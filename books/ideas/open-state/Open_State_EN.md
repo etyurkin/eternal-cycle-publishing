@@ -1090,6 +1090,20 @@ The same holds for a person's data. A person's talks, letters, and photographs a
 
 The state here is like the robot in the old books: strong and fast, but its first law is do not harm the person it serves.
 
+## Chapter 36. Roots, Eight Hours, and Open History
+
+A state does not begin with an office. It begins with a family. Family is roots. The stronger the roots, the steadier the tree. A person with a home, people close to them, and a child stands firmly on the ground. Such a person is hard to bend by outside pressure, because they have a point of support.
+
+When people are separated, each living alone, far from relatives and neighbours, the tree is left without roots. A country like that is easy to rule by fear. So an Open State protects the family just as it protects the person: housing near loved ones, help for parents, time for children, respect for old people. This is not a gift from the state. It is its foundation.
+
+Everyone has twenty-four hours in a day. Eight hours are often lost: waiting, papers, trips to offices, repeating the same thing to different people. Those eight hours can be given back. Not by a miracle, but by optimization and automation: the machine does the routine, the person thinks, works, rests, and lives with their family. Night, morning, or day — everyone has their own strong time. The state must not break a person's rhythm to fit an office schedule.
+
+This book is written openly. Every chapter, every correction, and every date can be seen by everyone. Later, anyone can look and see what changed, when, and why. That way history is not rewritten afterwards. A mistake is not hidden; it is corrected openly, as in Chapter 24.
+
+Open history protects both the author and the reader. You do not have to take anyone's word for it. You can check. You do not have to argue with a retelling. You can open the text and the journal of changes.
+
+Roots give a person strength. Eight returned hours give them time. Open history gives them truth. On these three things stands a home you can live in.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.

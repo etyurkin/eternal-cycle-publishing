@@ -1090,6 +1090,20 @@ Lo mismo vale para los datos de una persona. Sus conversaciones, sus cartas y su
 
 El Estado es aquí como el robot de los libros viejos: fuerte y rápido, pero su primera ley es no dañar a la persona a la que sirve.
 
+## Capítulo 36. Raíces, ocho horas e historia abierta
+
+Un Estado no empieza con una oficina. Empieza con una familia. La familia son las raíces. Cuanto más fuertes son las raíces, más firme está el árbol. Una persona con casa, gente cercana y un hijo se mantiene firme sobre la tierra. Es difícil doblarla con presión ajena, porque tiene un punto de apoyo.
+
+Cuando se separa a la gente, cada uno viviendo solo, lejos de los suyos y de los vecinos, el árbol queda sin raíces. Un país así se gobierna fácilmente con miedo. Por eso el Estado Abierto protege a la familia igual que protege a la persona: vivienda cerca de los seres queridos, ayuda para los padres, tiempo para los hijos, respeto para los viejos. No es un regalo del Estado. Es su fundamento.
+
+Cada persona tiene veinticuatro horas al día. Ocho horas se pierden a menudo: esperas, papeles, viajes a oficinas, repetir lo mismo a gente distinta. Esas ocho horas pueden volver. No por un milagro, sino por optimización y automatización: la máquina hace la rutina, la persona piensa, trabaja, descansa y vive con su familia. La noche, la mañana o el día: cada uno tiene su hora fuerte. El Estado no debe romper el ritmo de una persona por el horario de una oficina.
+
+Este libro se escribe abiertamente. Cada capítulo, cada corrección y cada fecha los puede ver cualquiera. Después, cualquiera puede mirar qué cambió, cuándo y por qué. Así la historia no se reescribe después. Un error no se esconde; se corrige abiertamente, como en el capítulo 24.
+
+La historia abierta protege al autor y al lector. No hay que creer a nadie por su palabra. Se puede comprobar. No hay que discutir con el resumen de otros. Se puede abrir el texto y el registro de cambios.
+
+Las raíces dan fuerza. Ocho horas devueltas dan tiempo. La historia abierta da verdad. Sobre estas tres cosas se sostiene una casa donde se puede vivir.
+
 ## Final. ¿Has leído el libro?
 
 La respuesta a la pregunta del libro es simple: ¿has leído el libro? Si no, por favor léelo, y luego haz tus preguntas. Y preferiblemente después de entender lo que has leído.

@@ -1090,6 +1090,20 @@ Il en va de même pour les données d'une personne. Ses conversations, ses lettr
 
 L'État est ici comme le robot des vieux livres : fort et rapide, mais sa première loi est de ne pas nuire à la personne qu'il sert.
 
+## Chapitre 36. Les racines, huit heures et l'histoire ouverte
+
+Un État ne commence pas par un bureau. Il commence par une famille. La famille, ce sont les racines. Plus les racines sont fortes, plus l'arbre tient debout. Une personne qui a une maison, des proches et un enfant se tient fermement sur la terre. On la plie difficilement par la pression des autres, parce qu'elle a un point d'appui.
+
+Quand on sépare les gens, chacun vivant seul, loin des siens et des voisins, l'arbre reste sans racines. Un pays comme cela se gouverne facilement par la peur. L'État Ouvert protège donc la famille comme il protège la personne : un logement près des proches, de l'aide pour les parents, du temps pour les enfants, du respect pour les vieillards. Ce n'est pas un cadeau de l'État. C'est sa fondation.
+
+Chacun a vingt-quatre heures dans une journée. Huit heures se perdent souvent : l'attente, les papiers, les voyages aux bureaux, répéter la même chose à des gens différents. Ces huit heures peuvent revenir. Pas par miracle, mais par l'optimisation et l'automatisation : la machine fait la routine, la personne réfléchit, travaille, se repose et vit avec sa famille. La nuit, le matin ou le jour — chacun a son heure forte. L'État ne doit pas briser le rythme d'une personne pour l'horaire d'un bureau.
+
+Ce livre s'écrit ouvertement. Chaque chapitre, chaque correction et chaque date sont visibles par tous. Plus tard, n'importe qui peut regarder : qu'est-ce qui a changé, quand et pourquoi. Ainsi l'histoire ne se réécrit pas après coup. Une erreur ne se cache pas ; elle se corrige ouvertement, comme au chapitre 24.
+
+L'histoire ouverte protège l'auteur et le lecteur. Il ne faut croire personne sur parole. On peut vérifier. Il ne faut pas discuter avec un résumé des autres. On peut ouvrir le texte et le journal des changements.
+
+Les racines donnent la force. Huit heures rendues donnent le temps. L'histoire ouverte donne la vérité. Sur ces trois choses tient une maison où l'on peut vivre.
+
 ## Finale. Avez-vous lu le livre ?
 
 La réponse à la question du livre est simple : avez-vous lu le livre ? Sinon, veuillez le lire, puis posez vos questions. Et de préférence après avoir compris ce que vous avez lu.
