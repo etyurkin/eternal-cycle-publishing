@@ -1118,6 +1118,24 @@ Cada persona tiene derecho a contar su papel en un asunto con sus propias palabr
 
 La libertad, la transparencia y la responsabilidad no las necesita solo el Estado. Las necesita cada habitante. Una aldea se sostiene en la confianza, un Estado se sostiene en tres reglas, y la señal de una persona siempre llega al lugar donde puede ser escuchada.
 
+## Capítulo 38. El precio de la libertad
+
+La gente dice: libre como un pájaro. Pero pocos preguntan cuánto cuesta la libertad de un pájaro.
+
+El pájaro sobrevive cada día. Busca gusanos. Construye un nido. Protege a sus polluelos de las ardillas y de otros peligros. No todo pájaro puede volar hasta la mitad del Dniéper: el río es ancho, y batir las alas es un trabajo duro. Corre cien metros y escucha tu propia respiración.
+
+Una persona quiere para cenar borscht, salo y un poco de coñac. Y puede permitírselo, ahorrando en tonterías. El pájaro no puede permitirse nada de eso. Para él, cada día es supervivencia. Lo mismo les pasa a las ardillas, los ciervos, los coyotes y los mapaches. Una sola tarea: reproducirse y mantener viva la especie.
+
+Lo mismo pasa con los perros. La organización se llama Humane Society, sociedad humana. El nombre promete cuidar a los animales abandonados. Pero en Toronto el dueño tiene un mínimo de cinco días, sin contar el día de llegada del perro ni los días en que el centro está cerrado, para recuperar a su perro, pagando 40 $ más 20 $ por cada día. Si no viene, el perro pasa a ser propiedad de la ciudad y puede ser dado en adopción, transferido o sacrificado.
+
+Lo sé por mi propia vida. Cuando me metieron en la cárcel, a mis perros Sasha y Jay los llevaron a refugios distintos, aunque se conocen y juntos habrían estado más tranquilos. Me soltaron la noche del cuarto día, y la mañana del quinto día fui a dos refugios distintos y los salvé a tiempo.
+
+¿Y si no hubieran sido cuatro días de cárcel, sino veintiún días de clínica? Habría perdido todos los plazos. Mis perros habrían pasado a ser propiedad de la ciudad. A un perrito bonito le encontrarán comprador. A un perro viejo y herido, que necesita cuidados especiales, lo sacrificarán, para no tener la jaula ocupada en vano.
+
+A una persona que cae en desgracia casi no se le da ninguna oportunidad de salvar a quienes dependen de ella. El nombre promete humanidad, pero el sistema cuenta jaulas y dinero.
+
+Un Estado que promete libertad debe contar su precio. La libertad sin pan, sin casa y sin seguridad es una imagen, no una vida. El Estado Abierto no promete el paraíso. Cuenta con honestidad lo que una persona necesita para que su libertad sea real, y no la de un pájaro.
+
 ## Final. ¿Has leído el libro?
 
 La respuesta a la pregunta del libro es simple: ¿has leído el libro? Si no, por favor léelo, y luego haz tus preguntas. Y preferiblemente después de entender lo que has leído.

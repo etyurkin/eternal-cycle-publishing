@@ -1118,6 +1118,24 @@ Every person has the right to tell their part in a matter in their own words. If
 
 Freedom, transparency, and responsibility are needed not only by the state. They are needed by every resident. A village stands on trust, a state stands on three rules, and a person's signal always reaches the place where it can be heard.
 
+## Chapter 38. The Price of Freedom
+
+People say: free as a bird. But few ask what a bird's freedom costs.
+
+A bird survives every day. It looks for worms. It builds a nest. It guards its chicks from squirrels and other dangers. Not every bird can fly to the middle of the Dnieper: the river is wide, and beating wings is hard work. Run a hundred metres and listen to your own breathing.
+
+A person wants borscht, salo and a little cognac for supper. And can afford it, by saving on trifles. A bird cannot afford any of that. Every day for a bird is survival. The same for squirrels, deer, coyotes and raccoons. One task: to breed and to keep the kind alive.
+
+It is the same with dogs. The organisation is called the Humane Society. The name promises care for abandoned animals. But in Toronto an owner has a minimum of five days, not counting the day the dog arrives or days the centre is closed, to take the dog back, paying $40 plus $20 for each day. If the owner does not come, the dog becomes the property of the city and may be adopted out, transferred, or put down.
+
+I know this from my own life. When I was put in jail, my dogs Sasha and Jay were taken to different shelters, although they know each other and would have been calmer together. I was released on the night of the fourth day, and on the morning of the fifth day I went to two different shelters and saved them in time.
+
+And what if it had not been four days in jail, but twenty-one days in a clinic? I would have missed every deadline. My dogs would have become the property of the city. A cute little dog will find a buyer. An old, injured dog who needs special care will be put down, so the cage is not kept for nothing.
+
+A person who falls into trouble is given almost no chance to save those who depend on him. The name promises humanity, but the system counts cages and money.
+
+A state that promises freedom must count its price. Freedom without bread, a home and safety is a picture, not a life. The Open State does not promise paradise. It honestly counts what a person needs for freedom to be real, and not a bird's freedom.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.

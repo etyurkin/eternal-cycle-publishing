@@ -1118,6 +1118,24 @@ Chaque personne a le droit de raconter son rôle dans une affaire avec ses propr
 
 La liberté, la transparence et la responsabilité ne sont pas nécessaires seulement à l'État. Elles sont nécessaires à chaque habitant. Un village tient par la confiance, un État tient par trois règles, et le signal d'une personne arrive toujours là où il peut être entendu.
 
+## Chapitre 38. Le prix de la liberté
+
+On dit : libre comme un oiseau. Mais peu de gens demandent ce que coûte la liberté d'un oiseau.
+
+L'oiseau survit chaque jour. Il cherche des vers. Il construit un nid. Il protège ses petits des écureuils et des autres dangers. Tous les oiseaux ne peuvent pas voler jusqu'au milieu du Dniepr : la rivière est large, et battre des ailes est un travail dur. Courez cent mètres et écoutez votre propre souffle.
+
+Un homme veut pour le souper un bortsch, du salo et un peu de cognac. Et il peut se le permettre, en économisant sur des riens. L'oiseau ne peut rien se permettre de tout cela. Pour lui, chaque jour est une survie. Il en va de même pour les écureuils, les cerfs, les coyotes et les ratons laveurs. Une seule tâche : se reproduire et garder l'espèce en vie.
+
+Il en va de même pour les chiens. L'organisation s'appelle la Humane Society, la société humaine. Le nom promet de prendre soin des animaux abandonnés. Mais à Toronto, le maître a au minimum cinq jours, sans compter le jour d'arrivée du chien ni les jours de fermeture, pour reprendre son chien, en payant 40 $ plus 20 $ par jour. S'il ne vient pas, le chien devient la propriété de la ville et peut être adopté, transféré ou euthanasié.
+
+Je le sais par ma propre vie. Quand on m'a mis en prison, mes chiens Sasha et Jay ont été emmenés dans des refuges différents, alors qu'ils se connaissent et qu'ils auraient été plus calmes ensemble. J'ai été libéré la nuit du quatrième jour, et le matin du cinquième jour je suis allé dans deux refuges différents et je les ai sauvés à temps.
+
+Et si ce n'avait pas été quatre jours de prison, mais vingt et un jours de clinique ? J'aurais manqué tous les délais. Mes chiens seraient devenus la propriété de la ville. Un petit chien mignon trouvera un acheteur. Un chien vieux et blessé, qui a besoin de soins particuliers, sera euthanasié, pour ne pas garder la cage pour rien.
+
+À un homme tombé dans le malheur, on ne laisse presque aucune chance de sauver ceux qui dépendent de lui. Le nom promet l'humanité, mais le système compte les cages et l'argent.
+
+Un État qui promet la liberté doit en compter le prix. La liberté sans pain, sans maison et sans sécurité est une image, pas une vie. L'État Ouvert ne promet pas le paradis. Il compte honnêtement ce qu'il faut à un homme pour que sa liberté soit réelle, et non celle d'un oiseau.
+
 ## Finale. Avez-vous lu le livre ?
 
 La réponse à la question du livre est simple : avez-vous lu le livre ? Sinon, veuillez le lire, puis posez vos questions. Et de préférence après avoir compris ce que vous avez lu.
