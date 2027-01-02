@@ -7,92 +7,36 @@ on:
     paths:
       - "sources/**/*.md"
       - "books/**/*.md"
-      - "books/**/*.pdf"
-      - "books/**/*.epub"
-      - "gallery/**"
-      - "scripts/build_gallery.py"
+      - "scripts/build_books.sh"
       - ".github/workflows/build-books.yml"
       - "!**/README*.md"
 
 permissions:
   contents: read
 
+concurrency:
+  group: build-books-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     name: Build PDF and EPUB with Pandoc/XeLaTeX
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
-      - name: Check out repository with full history
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          fetch-depth: 0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Install Pandoc and XeLaTeX
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-dejavu fonts-noto-core lmodern poppler-utils file unzip
+          sudo apt-get install -y --no-install-recommends \
+            pandoc texlive-xetex texlive-latex-recommended \
+            texlive-latex-extra texlive-fonts-recommended \
+            lmodern fonts-dejavu-core fonts-noto-core poppler-utils file unzip
           pandoc --version | head -1
           xelatex --version | head -1
-      - name: Build PDF and EPUB from Markdown sources
-        shell: bash
-        run: |
-          set -u
-          mkdir -p dist build-logs
-          failures=0
-          built=0
-          shopt -s nullglob
-          for src in sources/*/book_*.md sources/*.md books/ideas/open-state/*.md; do
-            base="$(basename "$src" .md)"
-            [ "$base" = "README" ] && continue
-            case "$src" in
-              books/ideas/open-state/*) prefix="open-state-" ;;
-              sources/*/*) prefix="$(basename "$(dirname "$src")")-" ;;
-              *) prefix="" ;;
-            esac
-            echo "::group::$src"
-            for fmt in pdf epub; do
-              out="dist/${prefix}${base}.${fmt}"
-              log="build-logs/${prefix}${base}.${fmt}.log"
-              if [ "$fmt" = "pdf" ]; then
-                pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):." --pdf-engine=xelatex --toc --toc-depth=2 -V geometry:margin=2.5cm -V mainfont="DejaVu Serif" -V sansfont="DejaVu Sans" -V monofont="DejaVu Sans Mono" -V colorlinks=true -o "$out" >"$log" 2>&1
-              else
-                pandoc "$src" --from=markdown --resource-path="$(dirname "$src"):." --toc --toc-depth=2 -o "$out" >"$log" 2>&1
-              fi
-              status=$?
-              cat "$log"
-              if [ "$status" -ne 0 ] || [ ! -s "$out" ]; then
-                echo "::error file=$src::Failed to build $out (exit $status); see build-logs artifact"
-                failures=$((failures + 1))
-              else
-                built=$((built + 1))
-                ls -lh "$out"
-              fi
-            done
-            echo "::endgroup::"
-          done
-          echo "Built files: $built; failures: $failures" >> "$GITHUB_STEP_SUMMARY"
-          ls -lh dist >> "$GITHUB_STEP_SUMMARY" || true
-          [ "$built" -gt 0 ] && [ "$failures" -eq 0 ]
-      - name: Check build quality
-        if: always()
-        shell: bash
-        run: |
-          set -u
-          bad=0
-          shopt -s nullglob
-          for f in dist/*.pdf; do
-            echo "== $f"
-            file "$f"
-            pdfinfo "$f" | grep -E '^(Pages|Page size|File size):' || bad=1
-            pdftotext "$f" - 2>/dev/null | head -c 500
-            echo
-          done
-          for f in dist/*.epub; do
-            echo "== $f"
-            file "$f"
-            unzip -t "$f" | tail -1 || bad=1
-          done
-          exit "$bad"
-      - name: Upload PDF, EPUB and build logs
+      - name: Build and check books
+        run: bash scripts/build_books.sh
+      - name: Upload built books
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -101,146 +45,4 @@ jobs:
             dist/**
             build-logs/**
           if-no-files-found: warn
-      - name: Set up Python for site build
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
-        with:
-          python-version: "3.12"
-          cache: pip
-          cache-dependency-path: requirements-validation.txt
-      - name: Build site HTML the same way publish.yml does
-        shell: bash
-        run: |
-          python -m pip install -r requirements-validation.txt
-          python scripts/sync_mobile_readers.py
-          python scripts/sync_gallery.py
-          # build_catalog omitted: it currently fails on the legacy books/ideas path, as in publish.yml
-          # verify_catalog_sources omitted for the same legacy-path failure
-          # unit tests omitted here; publish.yml runs them
-          python scripts/build_gallery.py --output _site
-      - name: Add book updated timestamps to site HTML pages
-        shell: bash
-        run: |
-          python3 - <<'PY'
-          import json, os, re, subprocess
-          from datetime import datetime, timezone
-          from pathlib import Path
-          def strings(x):
-              if isinstance(x, str):
-                  yield x
-              elif isinstance(x, dict):
-                  for v in x.values():
-                      yield from strings(v)
-              elif isinstance(x, list):
-                  for v in x:
-                      yield from strings(v)
-          def last_change(paths):
-              dates = []
-              for p in sorted(set(paths)):
-                  out = subprocess.run(['git', 'log', '-1', '--format=%cI', '--', p], capture_output=True, text=True).stdout.strip()
-                  if out:
-                      dates.append(datetime.fromisoformat(out))
-              return max(dates) if dates else None
-          data = json.loads(Path('gallery/books.json').read_text(encoding='utf-8'))
-          books = data.get('books', []) if isinstance(data, dict) else data
-          manifest = {}
-          edition_pages = 0
-          hall_cards = 0
-          rows = []
-          for book in books:
-              bid = book.get('id')
-              lang = book.get('language') or book.get('lang') or 'en'
-              if not bid:
-                  continue
-              candidates = [f'sources/{bid}/book_{lang}.md']
-              if bid == 'open-state':
-                  candidates += [str(p) for p in Path('books/ideas/open-state').glob(f'*{lang}*.md')]
-              candidates += [s.lstrip('/') for s in strings(book.get('files', {})) if s.endswith(('.md', '.pdf', '.epub'))]
-              changed = last_change(candidates)
-              if changed is None:
-                  print(f'::warning::No git history found for {bid} ({lang}); timestamp skipped')
-                  continue
-              utc = changed.astimezone(timezone.utc)
-              stamp = utc.strftime('%Y-%m-%d %H:%M UTC')
-              label = 'Обновлено' if lang == 'ru' else 'Last updated'
-              snippet = f'<p class="book-updated" data-book="{bid}" data-lang="{lang}">{label}: <time datetime="{utc.isoformat()}">{stamp}</time></p>'
-              manifest[f'{bid}/{lang}'] = utc.isoformat()
-              rows.append(f'| {bid} | {lang} | {stamp} |')
-              page = Path(f'_site/editions/{bid}/{lang}/index.html')
-              if page.exists():
-                  html = page.read_text(encoding='utf-8')
-                  if 'book-updated' not in html:
-                      if '</h1>' in html:
-                          html = html.replace('</h1>', '</h1>' + snippet, 1)
-                      elif '</main>' in html:
-                          html = html.replace('</main>', snippet + '</main>', 1)
-                      else:
-                          html = html.replace('</body>', snippet + '</body>', 1)
-                      page.write_text(html, encoding='utf-8')
-                      edition_pages += 1
-              halls = [Path('_site/ru/index.html')] if lang == 'ru' else [Path('_site/index.html'), Path('_site/en/index.html')]
-              for hall in halls:
-                  if not hall.exists():
-                      continue
-                  html = hall.read_text(encoding='utf-8')
-                  pattern = re.compile(r'(<article[^>]*\bid="' + re.escape(bid) + r'"[^>]*>)(.*?)(</article>)', re.S)
-                  def add_card(m, bid=bid, snippet=snippet):
-                      global hall_cards
-                      if f'data-book="{bid}"' in m.group(2):
-                          return m.group(0)
-                      hall_cards += 1
-                      return m.group(1) + m.group(2) + snippet + m.group(3)
-                  html = pattern.sub(add_card, html, count=1)
-                  hall.write_text(html, encoding='utf-8')
-          Path('_site/book-updated.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-          print(f'Timestamps added: {edition_pages} edition pages, {hall_cards} hall cards, {len(manifest)} books')
-          for row in rows:
-              print(row)
-          summary = os.environ.get('GITHUB_STEP_SUMMARY')
-          if summary:
-              with open(summary, 'a', encoding='utf-8') as f:
-                  f.write('\n## Book updated timestamps\n| Book | Language | Last changed |\n|---|---|---|\n' + '\n'.join(rows) + f'\n\nEdition pages stamped: {edition_pages}; hall cards stamped: {hall_cards}.\n')
-          if edition_pages == 0 or hall_cards == 0:
-              raise SystemExit('Timestamp injection failed: no edition pages or hall cards were stamped')
-          PY
-          python scripts/prepare_pages_artifact.py --site _site
-          test -f _site/index.html
-          test -f _site/book-updated.json
-          grep -r -l 'book-updated' _site --include='*.html' | sort
-          echo "HTML pages with timestamps: $(grep -r -l 'book-updated' _site --include='*.html' | wc -l)"
-      - name: Upload site with timestamps
-        if: github.ref == 'refs/heads/main'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-        with:
-          name: site-with-timestamps
-          path: _site
-          include-hidden-files: true
-          if-no-files-found: error
-  deploy:
-    name: Deploy site with book timestamps
-    if: github.ref == 'refs/heads/main'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    concurrency:
-      group: eternal-cycle-pages-production
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Download site with timestamps
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with:
-          name: site-with-timestamps
-          path: _site
-      - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
-        with:
-          path: _site
-          include-hidden-files: true
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+          retention-days: 30
