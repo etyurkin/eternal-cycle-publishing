@@ -1060,6 +1060,16 @@ Clef brings back living work. Experiment, check, step back, try again — all at
 
 An Open State is built the same way. Law, book, and city system change in small steps, openly, with checking and a way back. The man by the stone removes fear. The open journal removes lies. Together they give a simple thing: go where you believe you must, and we will keep the truth about the road.
 
+## Chapter 35. A Law Must Not Harm a Person
+
+Robots have simple laws: do not harm a person, obey a person, protect yourself — in that order. The Open State takes the same order for itself.
+
+No law, no rule, no state program may harm the population. If a law harms people, the law is at fault, not the people. Such a law is stopped, checked for whom it helped and whom it harmed, and fixed openly, with a number, a deadline, and the name of the person responsible.
+
+The same holds for a person's data. A person's talks, letters, and photographs are theirs. The state and companies do not take them to train their programs in silence, with one small-print checkbox. Consent must be clear: what is taken, why, for how long, and how to refuse. Refusal is not punished. A service without training consent stays the same service.
+
+The state here is like the robot in the old books: strong and fast, but its first law is do not harm the person it serves.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.

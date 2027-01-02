@@ -1060,6 +1060,16 @@ Clef ramène le travail vivant. Essai, vérification, pas en arrière, nouvel es
 
 Un État Ouvert est bâti de la même façon. La loi, le livre et le système de la ville changent par petits pas, ouvertement, avec vérification et chemin de retour. L'homme près de la pierre enlève la peur. Le journal ouvert enlève le mensonge. Ensemble, ils donnent une chose simple : va où tu crois devoir aller, et nous garderons la vérité sur la route.
 
+## Chapitre 35. Une loi ne doit pas nuire à la personne
+
+Les robots ont des lois simples : ne nuis pas à la personne, obéis à la personne, protège-toi — dans cet ordre. L'État Ouvert prend le même ordre pour lui-même.
+
+Aucune loi, aucune règle, aucun programme de l'État ne doit nuire à la population. Si une loi nuit aux gens, c'est la loi qui a tort, pas les gens. On arrête une telle loi, on regarde à qui elle a aidé et à qui elle a nui, et on la corrige ouvertement, avec un numéro, un délai et le nom de la personne responsable.
+
+Il en va de même pour les données d'une personne. Ses conversations, ses lettres et ses photographies sont à elle. L'État et les entreprises ne les prennent pas pour entraîner leurs programmes en silence, avec une petite case en petits caractères. Le consentement doit être clair : ce qu'on prend, pourquoi, pour combien de temps, et comment refuser. Le refus n'est pas puni. Un service sans consentement d'entraînement reste le même service.
+
+L'État est ici comme le robot des vieux livres : fort et rapide, mais sa première loi est de ne pas nuire à la personne qu'il sert.
+
 ## Finale. Avez-vous lu le livre ?
 
 La réponse à la question du livre est simple : avez-vous lu le livre ? Sinon, veuillez le lire, puis posez vos questions. Et de préférence après avoir compris ce que vous avez lu.

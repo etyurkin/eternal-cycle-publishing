@@ -1060,6 +1060,16 @@ Clef devuelve el trabajo vivo. Prueba, comprobación, paso atrás, nuevo intento
 
 Un Estado Abierto se construye igual. La ley, el libro y el sistema de la ciudad cambian en pasos pequeños, abiertamente, con comprobación y camino de vuelta. El hombre junto a la piedra quita el miedo. El registro abierto quita la mentira. Juntos dan una cosa sencilla: ve donde creas que debes ir, y nosotros guardaremos la verdad sobre el camino.
 
+## Capítulo 35. Una ley no debe dañar a la persona
+
+Los robots tienen leyes simples: no dañes a la persona, obedece a la persona, protégete — en ese orden. El Estado Abierto toma el mismo orden para sí mismo.
+
+Ninguna ley, ninguna regla, ningún programa del Estado debe dañar a la población. Si una ley daña a la gente, la culpa es de la ley, no de la gente. Esa ley se detiene, se mira a quién ayudó y a quién dañó, y se corrige abiertamente, con un número, un plazo y el nombre de la persona responsable.
+
+Lo mismo vale para los datos de una persona. Sus conversaciones, sus cartas y sus fotografías son suyas. El Estado y las empresas no los toman para entrenar sus programas en silencio, con una casilla en letra pequeña. El consentimiento debe ser claro: qué se toma, para qué, por cuánto tiempo y cómo negarse. La negativa no se castiga. Un servicio sin consentimiento de entrenamiento sigue siendo el mismo servicio.
+
+El Estado es aquí como el robot de los libros viejos: fuerte y rápido, pero su primera ley es no dañar a la persona a la que sirve.
+
 ## Final. ¿Has leído el libro?
 
 La respuesta a la pregunta del libro es simple: ¿has leído el libro? Si no, por favor léelo, y luego haz tus preguntas. Y preferiblemente después de entender lo que has leído.
