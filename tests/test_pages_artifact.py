@@ -75,7 +75,7 @@ class PagesArtifactTests(unittest.TestCase):
             for rel in (*PAGES, *sorted(details)):
                 text = (site / rel).read_text()
                 self.assertIn('<span>Eternal Cycle Publishing</span>', text)
-                self.assertEqual(text.count('<article '), 1 if rel in details else (18 if rel.startswith('ru/') else 18))
+                self.assertEqual(text.count('<article '), 1 if rel in details else (19 if rel.startswith('ru/') else 19)  # 18 editions + Open State)
                 parser = Links()
                 parser.feed(text)
                 for url in parser.urls:
