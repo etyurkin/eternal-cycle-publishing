@@ -65,17 +65,27 @@ def ensure_full_history(source):
 
 def last_modified(source,b):
  paths=list(b.get('files',{}).values())
- paths.append(f"sources/{b['id']}/book_{b['language']}.md")
+ md_source=f"sources/{b['id']}/book_{b['language']}.md"
  if b.get('source_path'):paths.append(b['source_path'])
  ensure_full_history(source)
- try:
-  out=subprocess.run(['git','-C',str(source),'log','-1','--format=%ct','--']+paths,
-                     capture_output=True,text=True,timeout=30).stdout.strip()
-  if out:
-   return datetime.datetime.fromtimestamp(int(out),datetime.timezone.utc).isoformat(timespec='seconds')
- except Exception:pass
+ def git_date(extra,query):
+  try:
+   out=subprocess.run(['git','-C',str(source),'log','-1','--format=%ct']+extra+['--']+query,
+                      capture_output=True,text=True,timeout=30).stdout.strip()
+   return int(out) if out else None
+  except Exception:return None
+ # The MD source counts only when edited after its import: the 1 Jan 2027
+ # bulk import of every catalog source is not a book update and must not
+ # outrank a real change (Open State chapter 23, same day, earlier hour).
+ stamps=[s for s in (git_date([],paths) if paths else None,
+                     git_date(['--diff-filter=M'],[md_source])) if s]
+ if not stamps: # source-only book never edited: its addition is the date
+  stamp=git_date([],[md_source])
+  stamps=[stamp] if stamp else []
+ if stamps:
+  return datetime.datetime.fromtimestamp(max(stamps),datetime.timezone.utc).isoformat(timespec='seconds')
  dates=[]
- for rel in paths:
+ for rel in paths+[md_source]:
   f=Path(source)/rel
   if f.is_file():dates.append(datetime.datetime.fromtimestamp(f.stat().st_mtime,datetime.timezone.utc).isoformat(timespec='seconds'))
  return max(dates) if dates else ''

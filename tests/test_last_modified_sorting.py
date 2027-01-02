@@ -58,6 +58,62 @@ class LastModifiedSortingTests(unittest.TestCase):
                              key=lambda b: b['updated'], reverse=True)
             self.assertEqual([b['id'] for b in ordered], ['new', 'old'])
 
+    def test_bulk_md_source_import_does_not_bump_catalog_book(self):
+        # Regression (2 Jan 2027): Open State chapter 23 landed 1 Jan 15:56Z,
+        # then MD sources for every catalog book were bulk-imported at
+        # 18:56/18:58Z. Counting that import as an update pushed all 17
+        # catalog books above Open State (18th), though none of them changed.
+        with tempfile.TemporaryDirectory() as tmp:
+            src = Path(tmp) / 'src'
+            (src / 'sources' / 'catalog').mkdir(parents=True)
+            (src / 'books' / 'ideas' / 'open-state').mkdir(parents=True)
+            git(src, 'init', '-q')
+            (src / 'catalog.pdf').write_text('pdf')
+            git(src, 'add', '.')
+            git(src, 'commit', '-qm', 'catalog edition',
+                date='2026-12-22T10:00:00+00:00')
+            open_md = src / 'books' / 'ideas' / 'open-state' / 'Open_State_EN.md'
+            open_md.write_text('v1')
+            git(src, 'add', '.')
+            git(src, 'commit', '-qm', 'open state source',
+                date='2027-01-01T12:54:00+00:00')
+            open_md.write_text('v1 + chapter 23')
+            git(src, 'add', '.')
+            git(src, 'commit', '-qm', 'chapter 23',
+                date='2027-01-01T15:56:38+00:00')
+            (src / 'sources' / 'catalog' / 'book_en.md').write_text('imported')
+            git(src, 'add', '.')
+            git(src, 'commit', '-qm', 'bulk MD source import',
+                date='2027-01-01T18:58:44+00:00')
+
+            catalog = {'id': 'catalog', 'language': 'en',
+                       'files': {'pdf': 'catalog.pdf'}}
+            open_state = {'id': 'open-state', 'language': 'en', 'files': {},
+                          'source_path':
+                          'books/ideas/open-state/Open_State_EN.md'}
+            catalog_updated = build_gallery.last_modified(src, catalog)
+            open_updated = build_gallery.last_modified(src, open_state)
+
+            self.assertTrue(catalog_updated.startswith('2026-12-22'),
+                            catalog_updated)
+            self.assertTrue(open_updated.startswith('2027-01-01T15:56'),
+                            open_updated)
+            ordered = sorted(
+                [catalog | {'updated': catalog_updated},
+                 open_state | {'updated': open_updated}],
+                key=lambda b: b['updated'], reverse=True)
+            self.assertEqual([b['id'] for b in ordered],
+                             ['open-state', 'catalog'])
+
+            # A real later edit of the imported MD source does bump the book.
+            (src / 'sources' / 'catalog' / 'book_en.md').write_text('edited')
+            git(src, 'add', '.')
+            git(src, 'commit', '-qm', 'edit catalog source',
+                date='2027-01-03T10:00:00+00:00')
+            self.assertTrue(
+                build_gallery.last_modified(src, catalog)
+                .startswith('2027-01-03'))
+
 
 if __name__ == '__main__':
     unittest.main()
