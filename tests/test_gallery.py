@@ -30,11 +30,12 @@ class GalleryTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    out=Path(d)/'site';expected=build(SOURCE,out,'/eternal-cycle-publishing/')
    data=json.loads((ROOT/'gallery/books.json').read_text())
-   self.assertEqual(expected,{str(p.relative_to(out)) for p in out.rglob('*') if p.is_file()});self.assertEqual(len(expected),sum(len(b["files"])+2 for b in data)+7)
+   self.assertEqual(expected,{str(p.relative_to(out)) for p in out.rglob('*') if p.is_file()});self.assertEqual(len(expected),sum(len(b["files"])+2 for b in data)+9)  # +2 Open State source pages
    for language,rel in (('en','index.html'),('en','en/index.html'),('ru','ru/index.html')):
     count=sum(b['language']==language for b in data)
     text=(out/rel).read_text();self.assertIn(f'<html lang="{language}">',text)
-    p=Links();p.feed(text);self.assertEqual(p.cards,count);self.assertEqual(p.images,count)
+    p=Links();p.feed(text);self.assertEqual(p.cards,count+1);self.assertEqual(p.images,count)  # +1 Open State, no cover image
+    self.assertIn('id="open-state"',text)
     for url in p.urls:
      if url.startswith('/eternal-cycle-publishing/'):
       target=out/unquote(url.removeprefix('/eternal-cycle-publishing/'))
