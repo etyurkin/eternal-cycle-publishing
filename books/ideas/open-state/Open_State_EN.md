@@ -1018,6 +1018,48 @@ Direct contact from Chapter 25 closes into a ring here. A person does not ask a 
 
 A worthy state is built by argument, not by nodding along. Law as code, history without edits, a camera without masking, and a request with a number are one system. It cannot be bought with promises, and it cannot be rewritten after the fact.
 
+## Chapter 32. The Man by the Stone
+
+In the old tale a knight rides up to a stone at a crossroads. The stone says: go left and lose your horse, go right and lose your wife, go straight and find death. It looks like a choice, but there is no choice. A man is forced to pay for the road with those he loves, or with himself. That is why knights went straight: it was more honest to risk themselves than to put their loved ones in danger.
+
+In an Open State such a stone is not needed. A man lives near the crossroads. An ordinary local man, unremarkable, in work clothes and rubber boots. His small house is nearby. He is not a boss and not a judge. He does not decide another man's fate.
+
+The knight asks: "Which way should I go — straight, right, or left?" The man answers: "It is not for me to decide your fate. The direction is given to you and only to you. Go where you want. Everywhere is interesting. Not everything tasty has been eaten yet."
+
+But he does not hide the danger. He explains honestly what waits on each road. To the left, people hunt horses. Your horse is your friend and brother; the state will help, but you must watch over him too. To the right, your family will be guarded by the state, and not a hair will fall from the heads of your wife and children. Straight ahead is the unknown. To "lose your head" there does not mean to die. It means to meet what no one has seen before you, and to understand it.
+
+This is also how a red line is tested. If a line is drawn, ask: is it real, or is it only an old mark left by time? Real danger is named plainly, with facts. A false line is removed, not used to frighten children and adults for a hundred years.
+
+Freedom begins where fear for loved ones is taken away. Then a man chooses his road by interest and by duty, not by a threat carved in stone.
+
+## Chapter 33. The Warrior's Family Is Safe
+
+If the state sends a person to do an important task, it is dishonest to leave him wondering how his wife, children, and old parents will live at home. He did not leave for a walk. He risks his life, parts from his family, and misses the time when a father or mother is needed most. Care for his home is the duty of the state, not a favour from an official.
+
+So the warrior's family receives protection, income, housing, food, medicine, and help with the children by a clear rule, not by connections. The intentions of strangers are visible in the open journal, and danger is noticed early, not after harm is done. The state does not say, "We will try." It answers with a name, a deadline, and a record, as with every request in Chapter 29.
+
+The warrior's horse is not a thing either. It is transport and a friend. Where rest, water, oats, or new harness is needed, a person should be found nearby to help. The state does everything it can on its side. The warrior does everything on his. Honesty matters more here than a beautiful guarantee: a living friend cannot be protected by paper alone. He is protected together.
+
+When the warrior returns, his work does not vanish into a folder. History cannot be rewritten, so the child will later see what his father or mother did, and why they were not at home. In the child's helper, the first stories will not be strangers' cartoons, but family stories: how the child was born, how mother fed him, how father got up at night to change a diaper, how the parents cared for him and left to do their duty. From the age of five, a person needs to know that he was loved, and that his family was part of a larger history.
+
+The care of the state is visible in small things too. Apricots and peaches were once planted along roads so people could eat the fruit. Then the fruit began to fall and rot, and nobody gathered it, made juice or jam, or honestly decided to leave it to the soil. The tree did its work every year. The state did not finish its work. In an Open State, care is carried through to the end: if we plant, we gather; if we send a person away, we protect his family; if we begin a task, we record who answers for the result.
+
+## Chapter 34. The Journal That Saves Copernicus and Lisp
+
+Imagine that observations of the stars had always been kept in an open journal. Everyone saw the sky and recorded the date, the place, and the calculation. Then Copernicus comes and says: the Sun does not go around the Earth; the Earth goes around the Sun, and the Moon around the Earth. Here are the observations. Here are the formulas. Check them. If I am wrong, leave a comment and propose a correction.
+
+In such a world a man is not killed for an idea. The idea is checked. A mistake is visible to all and corrected without blood. A true idea becomes common quickly, because it does not need to be hidden and does not need permission from a court.
+
+The same journal is needed for science and technology. Every record has an author, a date, the previous version, and a checksum, as in Chapter 24. People argue not with a retelling, but with a document and a calculation.
+
+Lisp could have been saved the same way. It is a language that can describe new things without breaking itself. Living objects, multiple inheritance, and changing a running program while it works were made early in Lisp. A person tries an idea and sees the result at once, instead of waiting ten minutes while the machine rebuilds everything.
+
+Lisp was expected to be a miracle for the military and for artificial intelligence, but the machines of that time were weak. The miracle did not happen, and a good idea was thrown away. Other languages took another road: every new thing required changing the language itself and waiting for a long build. The engineer began to wait for the tool instead of thinking.
+
+Clef brings back living work. Experiment, check, step back, try again — all at once, next to the person. An engineer's speed grows not from artificial intelligence, but because unnecessary tools and unnecessary waiting have been removed.
+
+An Open State is built the same way. Law, book, and city system change in small steps, openly, with checking and a way back. The man by the stone removes fear. The open journal removes lies. Together they give a simple thing: go where you believe you must, and we will keep the truth about the road.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.

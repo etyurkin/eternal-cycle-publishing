@@ -1018,6 +1018,48 @@ Le contact direct du chapitre 25 se referme ici en cercle. La personne ne demand
 
 Un État digne se construit par la discussion, pas en hochant la tête. La loi comme code, l'histoire sans retouches, la caméra sans masque et la demande avec un numéro forment un seul système. On ne peut pas l'acheter avec des promesses, et on ne peut pas le réécrire après coup.
 
+## Chapitre 32. L'homme près de la pierre
+
+Dans le vieux conte, un chevalier arrive devant une pierre au carrefour. La pierre dit : va à gauche et tu perdras ton cheval, va à droite et tu perdras ta femme, va tout droit et tu trouveras la mort. On dirait un choix, mais il n'y a pas de choix. On force l'homme à payer la route avec ceux qu'il aime, ou avec lui-même. Voilà pourquoi les chevaliers allaient tout droit : il était plus honnête de risquer sa propre vie que de mettre ses proches en danger.
+
+Dans un État Ouvert, une telle pierre n'est pas nécessaire. Un homme vit près du carrefour. Un habitant ordinaire, sans rien de remarquable, en vêtements de travail et en bottes de caoutchouc. Sa petite maison est tout près. Il n'est ni chef ni juge. Il ne décide pas du destin d'un autre.
+
+Le chevalier demande : « Où dois-je aller — tout droit, à droite ou à gauche ? » L'homme répond : « Ce n'est pas à moi de décider de ton destin. La direction t'est donnée à toi, et à toi seul. Va où tu veux. Partout, c'est intéressant. Tout ce qui est bon n'a pas encore été mangé. »
+
+Mais il ne cache pas le danger. Il explique honnêtement ce qui attend sur chaque route. À gauche, on chasse les chevaux. Ton cheval est ton ami et ton frère ; l'État aidera, mais tu dois aussi veiller sur lui. À droite, ta famille sera gardée par l'État, et pas un cheveu ne tombera de la tête de ta femme et de tes enfants. Tout droit, c'est l'inconnu. « Perdre la tête » là-bas ne veut pas dire mourir. Cela veut dire rencontrer ce que personne n'a vu avant toi, et le comprendre.
+
+C'est aussi ainsi qu'on vérifie une ligne rouge. Si une ligne est tracée, il faut demander : est-elle vraie, ou seulement une vieille marque du temps ? Le danger vrai se nomme simplement, avec des faits. Une fausse ligne s'enlève ; on ne s'en sert pas pour faire peur aux enfants et aux adultes pendant cent ans.
+
+La liberté commence quand on enlève à l'homme la peur pour ses proches. Alors il choisit sa route par intérêt et par devoir, non par une menace gravée dans la pierre.
+
+## Chapitre 33. La famille du guerrier est en sécurité
+
+Si l'État envoie une personne accomplir une tâche importante, il est malhonnête de la laisser se demander comment sa femme, ses enfants et ses vieux parents vivront à la maison. Elle n'est pas partie en promenade. Elle risque sa vie, se sépare de sa famille et manque le moment où un père ou une mère est le plus nécessaire. Prendre soin de sa maison est le devoir de l'État, non une faveur d'un fonctionnaire.
+
+La famille du guerrier reçoit donc protection, revenu, logement, nourriture, soins et aide pour les enfants selon une règle claire, non par relations. Les intentions des étrangers sont visibles dans le journal ouvert, et le danger se voit tôt, pas après le mal. L'État ne dit pas : « Nous essaierons. » Il répond avec un nom, un délai et un enregistrement, comme pour chaque demande du chapitre 29.
+
+Le cheval du guerrier n'est pas une chose non plus. C'est un moyen de transport et un ami. Là où il faut du repos, de l'eau, de l'avoine ou un nouveau harnais, on doit trouver près de là une personne pour aider. L'État fait tout ce qu'il peut de son côté. Le guerrier fait tout du sien. L'honnêteté compte ici plus qu'une belle garantie : un ami vivant ne se protège pas avec du papier seul. On le protège ensemble.
+
+Quand le guerrier revient, son travail ne disparaît pas dans un dossier. L'histoire ne peut pas être réécrite ; l'enfant verra donc plus tard ce que son père ou sa mère a fait, et pourquoi ils n'étaient pas à la maison. Dans l'assistant de l'enfant, les premières histoires ne seront pas des dessins animés d'étrangers, mais des histoires de famille : comment l'enfant est né, comment maman l'a nourri, comment papa se levait la nuit pour changer une couche, comment les parents ont pris soin de lui et sont partis faire leur devoir. Dès cinq ans, une personne a besoin de savoir qu'elle a été aimée, et que sa famille faisait partie d'une histoire plus grande.
+
+Le soin de l'État se voit aussi dans les petites choses. On a planté autrefois des abricotiers et des pêchers le long des routes pour que les gens mangent les fruits. Puis les fruits ont commencé à tomber et à pourrir, et personne ne les ramassait, n'en faisait du jus ou de la confiture, et ne décidait honnêtement de les laisser à la terre. L'arbre faisait son travail chaque année. L'État ne finissait pas le sien. Dans un État Ouvert, le soin va jusqu'au bout : si on plante, on récolte ; si on envoie une personne au loin, on protège sa famille ; si on commence une tâche, on écrit qui répond du résultat.
+
+## Chapitre 34. Le journal qui sauve Copernic et Lisp
+
+Imaginez que les observations des étoiles aient toujours été gardées dans un journal ouvert. Chacun voyait le ciel et écrivait la date, le lieu et le calcul. Puis Copernic arrive et dit : le Soleil ne tourne pas autour de la Terre ; la Terre tourne autour du Soleil, et la Lune autour de la Terre. Voici les observations. Voici les formules. Vérifiez. Si je me trompe, laissez un commentaire et proposez une correction.
+
+Dans un tel monde, on ne tue pas un homme pour une idée. On vérifie l'idée. L'erreur est visible par tous et se corrige sans sang. Une idée vraie devient commune vite, parce qu'elle n'a pas besoin d'être cachée ni d'attendre la permission d'une cour.
+
+Le même journal est nécessaire pour la science et la technique. Chaque enregistrement a un auteur, une date, la version précédente et une somme de contrôle, comme au chapitre 24. On discute non avec un récit de seconde main, mais avec un document et un calcul.
+
+Lisp aurait pu être sauvé de la même façon. C'est un langage qui peut décrire des choses nouvelles sans se briser lui-même. Les objets vivants, l'héritage multiple et le changement d'un programme pendant qu'il fonctionne ont été faits tôt en Lisp. La personne essaie une idée et voit le résultat tout de suite, au lieu d'attendre dix minutes pendant que la machine reconstruit tout.
+
+On attendait de Lisp un miracle pour l'armée et pour l'intelligence artificielle, mais les machines de ce temps étaient faibles. Le miracle n'est pas venu, et une bonne idée a été jetée. D'autres langages ont pris une autre route : chaque chose nouvelle demandait de changer le langage lui-même et d'attendre une longue construction. L'ingénieur a commencé à attendre l'outil au lieu de penser.
+
+Clef ramène le travail vivant. Essai, vérification, pas en arrière, nouvel essai — tout de suite, à côté de la personne. La vitesse de l'ingénieur grandit non grâce à l'intelligence artificielle, mais parce qu'on a enlevé les outils inutiles et l'attente inutile.
+
+Un État Ouvert est bâti de la même façon. La loi, le livre et le système de la ville changent par petits pas, ouvertement, avec vérification et chemin de retour. L'homme près de la pierre enlève la peur. Le journal ouvert enlève le mensonge. Ensemble, ils donnent une chose simple : va où tu crois devoir aller, et nous garderons la vérité sur la route.
+
 ## Finale. Avez-vous lu le livre ?
 
 La réponse à la question du livre est simple : avez-vous lu le livre ? Sinon, veuillez le lire, puis posez vos questions. Et de préférence après avoir compris ce que vous avez lu.

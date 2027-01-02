@@ -1018,6 +1018,48 @@ El contacto directo del capítulo 25 se cierra aquí en círculo. La persona no 
 
 Un Estado digno se construye discutiendo, no asintiendo con la cabeza. La ley como código, la historia sin retoques, la cámara sin máscara y la petición con número forman un solo sistema. No se puede comprar con promesas, y no se puede reescribir después.
 
+## Capítulo 32. El hombre junto a la piedra
+
+En el cuento viejo, un caballero llega a una piedra en un cruce de caminos. La piedra dice: ve a la izquierda y perderás tu caballo, ve a la derecha y perderás a tu esposa, ve recto y encontrarás la muerte. Parece una elección, pero no hay elección. Obligan al hombre a pagar el camino con quienes ama, o consigo mismo. Por eso los caballeros iban recto: era más honesto arriesgar la propia vida que poner en peligro a sus seres queridos.
+
+En un Estado Abierto esa piedra no hace falta. Un hombre vive cerca del cruce. Un vecino común, sin nada notable, con ropa de trabajo y botas de goma. Su casita está cerca. No es jefe ni juez. No decide el destino de otro.
+
+El caballero pregunta: «¿Hacia dónde debo ir: recto, a la derecha o a la izquierda?». El hombre responde: «No me toca decidir tu destino. La dirección te ha sido dada a ti, y solo a ti. Ve donde quieras. En todas partes hay algo interesante. Todavía no se ha comido todo lo bueno».
+
+Pero no esconde el peligro. Explica con honestidad lo que espera en cada camino. A la izquierda cazan caballos. Tu caballo es tu amigo y tu hermano; el Estado ayudará, pero tú también debes cuidarlo. A la derecha, tu familia estará guardada por el Estado, y no caerá un cabello de la cabeza de tu esposa y de tus hijos. Recto está lo desconocido. «Perder la cabeza» allí no significa morir. Significa encontrar lo que nadie vio antes que tú, y comprenderlo.
+
+Así también se comprueba una línea roja. Si hay una línea dibujada, hay que preguntar: ¿es verdadera o solo una marca vieja del tiempo? El peligro verdadero se nombra con sencillez, con hechos. Una línea falsa se quita; no se usa para asustar a niños y adultos durante cien años.
+
+La libertad empieza cuando se le quita al hombre el miedo por sus seres queridos. Entonces elige su camino por interés y por deber, no por una amenaza grabada en piedra.
+
+## Capítulo 33. La familia del guerrero está segura
+
+Si el Estado envía a una persona a cumplir una tarea importante, es deshonesto dejarla preguntándose cómo vivirán en casa su esposa, sus hijos y sus padres viejos. No salió de paseo. Arriesga su vida, se separa de su familia y pierde el tiempo en que un padre o una madre son más necesarios. Cuidar su casa es deber del Estado, no un favor de un funcionario.
+
+Por eso la familia del guerrero recibe protección, ingreso, vivienda, comida, medicina y ayuda con los niños según una regla clara, no por contactos. Las intenciones de los extraños se ven en el registro abierto, y el peligro se nota temprano, no después del daño. El Estado no dice: «Lo intentaremos». Responde con un nombre, un plazo y un registro, como en cada solicitud del capítulo 29.
+
+El caballo del guerrero tampoco es una cosa. Es transporte y amigo. Donde hagan falta descanso, agua, avena o arneses nuevos, debe encontrarse cerca una persona que ayude. El Estado hace todo lo que puede de su lado. El guerrero hace todo del suyo. Aquí la honestidad vale más que una garantía bonita: a un amigo vivo no se lo protege solo con papel. Se lo protege entre todos.
+
+Cuando el guerrero vuelve, su trabajo no desaparece en una carpeta. La historia no se puede reescribir, así que el niño verá después lo que hizo su padre o su madre, y por qué no estaban en casa. En el ayudante del niño, las primeras historias no serán dibujos de extraños, sino historias de familia: cómo nació el niño, cómo mamá lo alimentó, cómo papá se levantaba de noche a cambiar un pañal, cómo los padres lo cuidaron y salieron a cumplir su deber. Desde los cinco años, una persona necesita saber que fue amada y que su familia formó parte de una historia más grande.
+
+El cuidado del Estado se ve también en las cosas pequeñas. Antes se plantaban albaricoques y melocotones junto a los caminos para que la gente comiera la fruta. Después la fruta empezó a caer y pudrirse, y nadie la recogía, ni hacía jugo o mermelada, ni decidía con honestidad dejarla para la tierra. El árbol hacía su trabajo cada año. El Estado no terminaba el suyo. En un Estado Abierto, el cuidado llega hasta el final: si plantamos, recogemos; si enviamos a una persona lejos, protegemos a su familia; si empezamos una tarea, escribimos quién responde por el resultado.
+
+## Capítulo 34. El registro que salva a Copérnico y a Lisp
+
+Imaginemos que las observaciones de las estrellas siempre se hubieran guardado en un registro abierto. Cada uno veía el cielo y escribía la fecha, el lugar y el cálculo. Entonces llega Copérnico y dice: el Sol no gira alrededor de la Tierra; la Tierra gira alrededor del Sol, y la Luna alrededor de la Tierra. Aquí están las observaciones. Aquí están las fórmulas. Compruébenlas. Si me equivoco, dejen un comentario y propongan una corrección.
+
+En un mundo así no se mata a un hombre por una idea. La idea se comprueba. El error lo ven todos y se corrige sin sangre. Una idea verdadera se vuelve común pronto, porque no necesita esconderse ni esperar permiso de una corte.
+
+El mismo registro hace falta para la ciencia y la técnica. Cada apunte tiene autor, fecha, versión anterior y suma de comprobación, como en el capítulo 24. Se discute no con un relato de segunda mano, sino con un documento y un cálculo.
+
+Lisp pudo salvarse de la misma manera. Es un lenguaje que puede describir cosas nuevas sin romperse a sí mismo. Los objetos vivos, la herencia múltiple y cambiar un programa mientras funciona se hicieron temprano en Lisp. La persona prueba una idea y ve el resultado enseguida, en vez de esperar diez minutos mientras la máquina reconstruye todo.
+
+De Lisp se esperaba un milagro para el ejército y para la inteligencia artificial, pero las máquinas de aquel tiempo eran débiles. El milagro no llegó, y una buena idea fue tirada. Otros lenguajes tomaron otro camino: cada cosa nueva exigía cambiar el lenguaje mismo y esperar una construcción larga. El ingeniero empezó a esperar la herramienta en vez de pensar.
+
+Clef devuelve el trabajo vivo. Prueba, comprobación, paso atrás, nuevo intento: todo enseguida, junto a la persona. La velocidad del ingeniero crece no por la inteligencia artificial, sino porque se quitaron las herramientas innecesarias y la espera innecesaria.
+
+Un Estado Abierto se construye igual. La ley, el libro y el sistema de la ciudad cambian en pasos pequeños, abiertamente, con comprobación y camino de vuelta. El hombre junto a la piedra quita el miedo. El registro abierto quita la mentira. Juntos dan una cosa sencilla: ve donde creas que debes ir, y nosotros guardaremos la verdad sobre el camino.
+
 ## Final. ¿Has leído el libro?
 
 La respuesta a la pregunta del libro es simple: ¿has leído el libro? Si no, por favor léelo, y luego haz tus preguntas. Y preferiblemente después de entender lo que has leído.
