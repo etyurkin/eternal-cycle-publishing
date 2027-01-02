@@ -14,6 +14,8 @@ PINNED_ACTIONS = {
     'actions/setup-python': '6d4fd22b20465ccc0f7354476588e8df7c9ca0e0',
     'actions/upload-pages-artifact': 'fc324d3547104276b827a68afc52ff2a11cc49c9',
     'actions/deploy-pages': '368f82528645a54fb793d4d04e342629a3f51346',
+    'actions/upload-artifact': 'cf430e030ddbb5b0abf93d22962f4752f3646cd9',
+    'actions/download-artifact': '9000827ccba6bdab643e8b6fd33ac0654aef8333',
 }
 
 
