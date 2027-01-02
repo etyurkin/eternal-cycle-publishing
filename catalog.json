@@ -2,7 +2,9 @@
   "schema": 3,
   "publisher": {
     "en": "Eternal Cycle Publishing",
-    "ru": "Издательство Вечный цикл"
+    "ru": "Издательство Вечный цикл",
+    "fr": "Éditions Boucle Éternelle",
+    "es": "Editorial Ciclo Eterno"
   },
   "language_codes": {
     "en": "English",
@@ -15,22 +17,30 @@
     {
       "id": "children",
       "en": "Children’s literature",
-      "ru": "Детская литература"
+      "ru": "Детская литература",
+      "fr": "Littérature jeunesse",
+      "es": "Literatura infantil"
     },
     {
       "id": "fiction",
       "en": "Fiction & short stories",
-      "ru": "Художественная литература и рассказы"
+      "ru": "Художественная литература и рассказы",
+      "fr": "Fiction et récits",
+      "es": "Ficción y relatos"
     },
     {
       "id": "technology",
       "en": "Technology & learning",
-      "ru": "Технологии и образование"
+      "ru": "Технологии и образование",
+      "fr": "Technologie et apprentissage",
+      "es": "Tecnología y aprendizaje"
     },
     {
       "id": "ideas",
       "en": "Essays & ideas",
-      "ru": "Эссе и идеи"
+      "ru": "Эссе и идеи",
+      "fr": "Essais et idées",
+      "es": "Ensayos e ideas"
     }
   ],
   "books": [
@@ -71,7 +81,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Un point au-dessus du sable",
+      "note_fr": "Littérature jeunesse",
+      "title_es": "Un punto sobre la arena",
+      "note_es": "Literatura infantil"
     },
     {
       "id": "in-the-beginning-there-was-a-question",
@@ -110,7 +124,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Au commencement était une question",
+      "note_fr": "Littérature jeunesse",
+      "title_es": "En el principio fue una pregunta",
+      "note_es": "Literatura infantil"
     },
     {
       "id": "in-the-margins-of-the-stars",
@@ -149,7 +167,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Dans les marges des étoiles",
+      "note_fr": "Littérature jeunesse",
+      "title_es": "En los márgenes de las estrellas",
+      "note_es": "Literatura infantil"
     },
     {
       "id": "seven-kings-vol-1",
@@ -190,7 +212,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Sept Rois · Derrière le paravent",
+      "note_fr": "Littérature jeunesse",
+      "title_es": "Siete reyes · Más allá de la pantalla",
+      "note_es": "Literatura infantil"
     },
     {
       "id": "seven-kings-vol-2",
@@ -231,7 +257,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Sept rois · Toutes les cordes",
+      "note_fr": "Littérature jeunesse",
+      "title_es": "Siete Reyes · Todas las cuerdas",
+      "note_es": "Literatura infantil"
     },
     {
       "id": "problems-with-chronology",
@@ -270,7 +300,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Problèmes de chronologie",
+      "note_fr": "Fiction et récits",
+      "title_es": "Problemas de cronología",
+      "note_es": "Ficción y relatos"
     },
     {
       "id": "standby-mode",
@@ -309,7 +343,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Mode veille",
+      "note_fr": "Fiction et récits",
+      "title_es": "Modo de espera",
+      "note_es": "Ficción y relatos"
     },
     {
       "id": "while-the-echo-lasts",
@@ -348,7 +386,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Tant que l'écho dure",
+      "note_fr": "Fiction et récits",
+      "title_es": "Mientras dure el eco",
+      "note_es": "Ficción y relatos"
     },
     {
       "id": "the-last-don-quixote",
@@ -375,7 +417,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Le Dernier Don Quichotte",
+      "note_fr": "Fiction et récits",
+      "title_es": "El último don Quijote",
+      "note_es": "Ficción y relatos"
     },
     {
       "id": "introduction-to-the-programmers-profession",
@@ -424,7 +470,11 @@
           ],
           "bundle": false
         }
-      ]
+      ],
+      "title_fr": "Introduction au métier de programmeur",
+      "note_fr": "Technologie et apprentissage",
+      "title_es": "Introducción a la profesión de programador",
+      "note_es": "Tecnología y aprendizaje"
     },
     {
       "id": "fishing-the-stream",
@@ -463,7 +513,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Pêcher dans le flux",
+      "note_fr": "Technologie et apprentissage",
+      "title_es": "Pescando en la corriente",
+      "note_es": "Tecnología y aprendizaje"
     },
     {
       "id": "code-bites",
@@ -512,7 +566,11 @@
           ],
           "bundle": false
         }
-      ]
+      ],
+      "title_fr": "Le code mord",
+      "note_fr": "Technologie et apprentissage",
+      "title_es": "El código muerde",
+      "note_es": "Tecnología y aprendizaje"
     },
     {
       "id": "philosophy-of-intent-machines",
@@ -566,7 +624,11 @@
             "ru"
           ]
         }
-      ]
+      ],
+      "title_fr": "Programmation inconsciente",
+      "note_fr": "Technologie et apprentissage",
+      "title_es": "Programación inconsciente",
+      "note_es": "Tecnología y aprendizaje"
     },
     {
       "id": "blueprint-we-made-it",
@@ -594,7 +656,11 @@
           ],
           "bundle": false
         }
-      ]
+      ],
+      "title_fr": "Blueprint. On a réussi !",
+      "note_fr": "Fiction et récits",
+      "title_es": "Blueprint. ¡Lo logramos!",
+      "note_es": "Ficción y relatos"
     },
     {
       "id": "book-of-side-effects",
@@ -638,7 +704,11 @@
         "pdf_sha256": "4fa8b3541626884c6fc6fef0404a53a022c682cac25dfb5d4430617907625c87",
         "page": 1,
         "sha256": "df3cfafec81a3322d827023790ff9dfc2fa1ea431d08875ded9704ead26d6e2c"
-      }
+      },
+      "title_fr": "Le Livre des effets secondaires",
+      "note_fr": "Fiction et récits",
+      "title_es": "El libro de los efectos secundarios",
+      "note_es": "Ficción y relatos"
     },
     {
       "id": "six-spray-cans",
@@ -674,7 +744,11 @@
         "pdf_sha256": "cac6a20d258565e9be04d43af18cda5c66c6d9dfbbc779d02979d3b95c9a1326",
         "page": 1,
         "sha256": "7e1b705a38817cfe4695528dcc4208a0a9c254b57f9cd4bec6c3f536e6c2fa37"
-      }
+      },
+      "title_fr": "Six bombes de peinture qui n'existaient pas",
+      "note_fr": "Fiction et récits",
+      "title_es": "Seis botes de spray que no existían",
+      "note_es": "Ficción y relatos"
     },
     {
       "id": "kind-man",
@@ -702,7 +776,11 @@
           ],
           "bundle": false
         }
-      ]
+      ],
+      "title_fr": "L'homme bon qui décida de rendre tout le monde bon",
+      "note_fr": "Fiction et récits",
+      "title_es": "El hombre bueno que decidió hacer buenos a todos",
+      "note_es": "Ficción y relatos"
     }
   ]
 }

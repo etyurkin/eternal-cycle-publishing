@@ -61,7 +61,7 @@ class PagesArtifactTests(unittest.TestCase):
             self.assertEqual(set(before) - set(after), remote | covers)
             cards = json.loads((ROOT / 'gallery/books.json').read_text())
             details = {'editions/'+c['id']+'/'+c['language']+'/index.html' for c in cards}
-            details |= {'editions/open-state/en/index.html','editions/open-state/ru/index.html'}
+            details |= {'editions/open-state/'+lang+'/index.html' for lang in ('en','ru','fr','es')}
             self.assertEqual(len(after), 123 + len(details))
             self.assertTrue(details.issubset(after))
             for rel in set(after) - set(PAGES) - details:

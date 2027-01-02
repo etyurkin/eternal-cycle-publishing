@@ -34,6 +34,11 @@ def verify_provenance(source,book):
   if kind=='epub' and (cover['member'] not in archive.namelist() or hashlib.sha256(archive.read(cover['member'])).hexdigest()!=cover['sha256']):raise ValueError('Cover source hash mismatch')
   if any(chapter not in archive.namelist() for chapter in description['chapters']):raise ValueError('Missing description source chapter')
 
+UI={
+ 'en':dict(hall='English hall',title='Books worth<br>coming back to.',intro='Fairy tales, prose, and notes on technology. Find a story behind a cover. Every PDF is laid out for reading on your phone.',source='Read the source (Markdown)',pdf='Read PDF',epub='EPUB for your reading app',zip=' · ZIP for the file bundle',page='Book page',updated='Last updated',read='Read: ',cover='Cover: ',skip='Skip to books',gallery='Book gallery',lang='Book language',eyebrow='An open book gallery',footer='Evgeniy Tyurkin · Eternal Cycle Publishing',sourcecat='Source catalogue on GitHub',rights='Free downloads do not grant commercial republication rights.',sort='Sort',new='Newest first',old='Oldest first',bytitle='By title',editions='editions',book='Book',reading='Kindred Spirits',bookhall='Book hall'),
+ 'ru':dict(hall='Русский зал',title='Книги, к которым<br>хочется вернуться.',intro='Сказки, проза и заметки о технологиях. Выберите обложку и найдите свою историю. Все PDF подготовлены для чтения с телефона.',source='Читать исходник (Markdown)',pdf='Читать PDF',epub='EPUB — для приложения-читалки',zip=' · ZIP — комплект файлов',page='Страница книги',updated='Обновлено',read='Читать: ',cover='Обложка: ',skip='К книгам',gallery='Книжная галерея',lang='Язык книг',eyebrow='Открытая книжная галерея',footer='Евгений Тюркин · Вечный цикл',sourcecat='Исходный каталог на GitHub',rights='Бесплатное скачивание не означает разрешения на коммерческое переиздание.',sort='Сортировка',new='Сначала новые',old='Сначала старые',bytitle='По названию',editions='изданий',book='Книга',reading='Единомышленники',bookhall='Книжный зал'),
+ 'fr':dict(hall='Salle française',title='Des livres auxquels<br>on revient.',intro='Contes, prose et notes sur la technologie. Éditions françaises gratuites, en source ouverte : lisez le Markdown, corrigez, proposez.',source='Lire la source (Markdown)',pdf='Lire le PDF',epub='EPUB pour votre liseuse',zip=' · ZIP — ensemble de fichiers',page='Page du livre',updated='Mis à jour',read='Lire : ',cover='Couverture : ',skip='Aller aux livres',gallery='Galerie de livres',lang='Langue des livres',eyebrow='Une galerie de livres ouverte',footer='Evgeniy Tyurkin · Éditions Boucle Éternelle',sourcecat='Catalogue source sur GitHub',rights='Le téléchargement gratuit ne donne pas le droit de réédition commerciale.',sort='Tri',new="Les plus récents d'abord",old="Les plus anciens d'abord",bytitle='Par titre',editions='éditions',book='Livre',reading='Kindred Spirits',bookhall='Salle des livres'),
+ 'es':dict(hall='Sala en español',title='Libros a los que<br>se vuelve.',intro='Cuentos, prosa y notas sobre tecnología. Ediciones en español gratuitas y de código abierto: lee el Markdown, corrige, propone.',source='Leer la fuente (Markdown)',pdf='Leer PDF',epub='EPUB para tu lector',zip=' · ZIP — conjunto de archivos',page='Página del libro',updated='Actualizado',read='Leer: ',cover='Portada: ',skip='Ir a los libros',gallery='Galería de libros',lang='Idioma de los libros',eyebrow='Una galería de libros abierta',footer='Evgeniy Tyurkin · Editorial Ciclo Eterno',sourcecat='Catálogo fuente en GitHub',rights='La descarga gratuita no concede derechos de reedición comercial.',sort='Orden',new='Primero los nuevos',old='Primero los antiguos',bytitle='Por título',editions='ediciones',book='Libro',reading='Kindred Spirits',bookhall='Sala de libros')}
 def open_state_cards():
  """Open State is published from Markdown source, not a reader edition."""
  base='https://github.com/etyurkin/eternal-cycle-publishing/blob/main/books/ideas/open-state/'
@@ -45,7 +50,27 @@ def open_state_cards():
   {'id':'open-state','language':'ru','title':'Открытое Государство','note':'Эссе и идеи',
    'description':'Государство как живой организм: живи как хочешь в границах других, с правом на интернет и собственный ИИ.',
    'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_RU.md',
-   'source_path':'books/ideas/open-state/Open_State_RU.md'}]
+   'source_path':'books/ideas/open-state/Open_State_RU.md'},
+  {'id':'open-state','language':'fr','title':'État Ouvert','note':'Essais et idées',
+   'description':"L'État comme organisme vivant : vivez comme vous voulez dans les limites des autres, avec un droit à internet et à votre propre IA.",
+   'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_FR.md',
+   'source_path':'books/ideas/open-state/Open_State_FR.md'},
+  {'id':'open-state','language':'es','title':'Estado Abierto','note':'Ensayos e ideas',
+   'description':'El Estado como organismo vivo: vive como quieras dentro de los límites de los demás, con derecho a internet y a tu propia IA.',
+   'cover':'','files':{},'source_only':True,'source_url':base+'Open_State_ES.md',
+   'source_path':'books/ideas/open-state/Open_State_ES.md'}]
+def source_cards(catalog):
+ """FR/ES parallel originals are published from Markdown source, like Open State."""
+ base='https://github.com/etyurkin/eternal-cycle-publishing/blob/main/'
+ cards=open_state_cards()
+ for book in catalog['books']:
+  for lang in ('fr','es'):
+   if 'title_'+lang not in book:continue
+   rel=f"sources/{book['id']}/book_{lang}.md"
+   cards.append({'id':book['id'],'language':lang,'title':book['title_'+lang],
+    'note':book.get('note_'+lang,''),'description':book['title_'+lang]+' — '+book.get('note_'+lang,''),
+    'cover':'','files':{},'source_only':True,'source_url':base+rel,'source_path':rel})
+ return cards
 
 _history_ready=set()
 def ensure_full_history(source):
@@ -92,36 +117,35 @@ def last_modified(source,b):
 
 def book_page(b):
  import re
- if not re.fullmatch(r'[a-zA-Z0-9_-]+',b['id']) or b['language'] not in ('en','ru'):raise ValueError('Unsafe book page')
+ if not re.fullmatch(r'[a-zA-Z0-9_-]+',b['id']) or b['language'] not in ('en','ru','fr','es'):raise ValueError('Unsafe book page')
  return 'editions/'+b['id']+'/'+b['language']+'/index.html'
 
 def render(lang,books,source,base,detail=None,reading=None):
- ru=lang=='ru';label='Русский зал' if ru else 'English hall';title='Книги, к которым<br>хочется вернуться.' if ru else 'Books worth<br>coming back to.'
- intro='Сказки, проза и заметки о технологиях. Выберите обложку и найдите свою историю. Все PDF подготовлены для чтения с телефона.' if ru else 'Fairy tales, prose, and notes on technology. Find a story behind a cover. Every PDF is laid out for reading on your phone.'
+ ru=lang=='ru';ui=UI[lang];label=ui['hall'];title=ui['title'];intro=ui['intro']
  cards=[]
  lang_books=sorted([b for b in books if b['language']==lang],key=lambda b:b.get('updated',''),reverse=True)
  for i,b in enumerate(lang_books,1):
   links=[]
   if b.get('source_only'):
-   links.append(f'<a href="{esc(b["source_url"])}">{"Читать исходник (Markdown)" if ru else "Read the source (Markdown)"}</a>')
+   links.append(f'<a href="{esc(b["source_url"])}">{ui['source']}</a>')
   for ext,path in b['files'].items():
    size=safe(source,path).stat().st_size/1024/1024
-   name=('Читать PDF' if ru else 'Read PDF') if ext=='pdf' else ext.upper()
+   name=ui['pdf'] if ext=='pdf' else ext.upper()
    links.append(f'<a href="{esc(base+quote(path))}"'+(' download' if ext!='pdf' else '')+f' aria-label="{esc(name+": "+b["title"])}">{name}<small>{size:.1f} MB</small></a>')
-  format_note='EPUB — для приложения-читалки' if ru else 'EPUB for your reading app'
-  if 'zip' in b['files']:format_note+=' · ZIP — комплект файлов' if ru else ' · ZIP for the file bundle'
+  format_note=ui['epub']
+  if 'zip' in b['files']:format_note+=ui['zip']
   page_url=base+book_page(b).removesuffix('index.html')
   cover_url=(b['source_url'] if b.get('source_only') else base+quote(b['files']['pdf'])) if detail else page_url
-  more='' if detail else f'<p><a href="{esc(page_url)}">{"Страница книги" if ru else "Book page"}</a></p>'
-  updated_line=f'<p class="book-updated">{"Обновлено" if ru else "Last updated"}: <time datetime="{esc(b.get("updated",""))}">{esc(b.get("updated","")[:10])}</time></p>' if b.get('updated') else ''
-  cards.append(f'''<article class="book" id="{esc(b['id'])}" data-updated="{esc(b.get('updated',''))}" data-title="{esc(b['title'])}"><figure class="frame"><a href="{esc(cover_url)}" aria-label="{esc(('Читать: ' if ru else 'Read: ')+b['title'])}">{f'<img src="{esc(base+b["cover"])}" alt="{esc(("Обложка: " if ru else "Cover: ")+b["title"])}" width="660" height="990" loading="lazy" decoding="async">' if b.get('cover') else f'<span class="cover-text">{esc(b["title"])}</span>'}</a></figure><div><p class="index">{i:02d} / {esc(b['note'])}</p><h3>{esc(b['title'])}</h3><p class="description">{esc(b['description'])}</p><div class="downloads">{''.join(links)}</div>{updated_line}<p class="format-note">{format_note}</p>{more}</div></article>''')
- canonical=base+book_page(detail).removesuffix('index.html') if detail else base+('ru/' if ru else '')
+  more='' if detail else f'<p><a href="{esc(page_url)}">{ui['page']}</a></p>'
+  updated_line=f'<p class="book-updated">{ui['updated']}: <time datetime="{esc(b.get("updated",""))}">{esc(b.get("updated","")[:10])}</time></p>' if b.get('updated') else ''
+  cards.append(f'''<article class="book" id="{esc(b['id'])}" data-updated="{esc(b.get('updated',''))}" data-title="{esc(b['title'])}"><figure class="frame"><a href="{esc(cover_url)}" aria-label="{esc(ui['read']+b['title'])}">{f'<img src="{esc(base+b["cover"])}" alt="{esc(ui['cover']+b["title"])}" width="660" height="990" loading="lazy" decoding="async">' if b.get('cover') else f'<span class="cover-text">{esc(b["title"])}</span>'}</a></figure><div><p class="index">{i:02d} / {esc(b['note'])}</p><h3>{esc(b['title'])}</h3><p class="description">{esc(b['description'])}</p><div class="downloads">{''.join(links)}</div>{updated_line}<p class="format-note">{format_note}</p>{more}</div></article>''')
+ hall_paths={'en':'','ru':'ru/','fr':'fr/','es':'es/'}
+ canonical=base+book_page(detail).removesuffix('index.html') if detail else base+hall_paths[lang]
  if detail:
-  intro=detail['description'];title=esc(detail['title']);label='Книга' if ru else 'Book'
- hall_paths={'en':'','ru':'ru/'}
+  intro=detail['description'];title=esc(detail['title']);label=ui['book']
  language_paths=hall_paths
- reading_label='Единомышленники' if ru else 'Kindred Spirits'
- reading_path=base+recommendations.PATHS[lang]
+ reading_label=ui['reading']
+ reading_path=base+recommendations.PATHS.get(lang,'recommended/')
  if reading is not None:
   language_paths=recommendations.PATHS
   canonical=reading_path;title=reading_label
@@ -129,22 +153,22 @@ def render(lang,books,source,base,detail=None,reading=None):
          else 'Recommended reading: fiction and technical books worth exploring.')
   collection=recommendations.render(lang,reading)
  else:
-  sort_label='Сортировка' if ru else 'Sort'
+  sort_label=ui['sort']
   sort_opts=(f'<label class="sort">{sort_label}: <select id="book-sort" aria-label="{sort_label}">'
-   f'<option value="updated-desc">{"Сначала новые" if ru else "Newest first"}</option>'
-   f'<option value="updated-asc">{"Сначала старые" if ru else "Oldest first"}</option>'
-   f'<option value="title">{"По названию" if ru else "By title"}</option></select></label>'
+   f'<option value="updated-desc">{ui['new']}</option>'
+   f'<option value="updated-asc">{ui['old']}</option>'
+   f'<option value="title">{ui['bytitle']}</option></select></label>'
    '<script>document.getElementById("book-sort").addEventListener("change",function(){'
    'var c=document.getElementById("collection"),cards=[].slice.call(c.querySelectorAll("article.book")),v=this.value;'
    'cards.sort(function(a,b){return v==="title"?a.dataset.title.localeCompare(b.dataset.title)'
    ':v==="updated-asc"?(a.dataset.updated||"").localeCompare(b.dataset.updated||"")'
    ':(b.dataset.updated||"").localeCompare(a.dataset.updated||"")});'
    'cards.forEach(function(x){c.appendChild(x)})});</script>')
-  collection=f'<div class="hall-bar"><h2 id="hall-title">{label}</h2><span class="count">{len(cards)} {"изданий" if ru else "editions"} · PDF / EPUB / ZIP</span>{sort_opts}</div>{"".join(cards)}'
+  collection=f'<div class="hall-bar"><h2 id="hall-title">{label}</h2><span class="count">{len(cards)} {ui['editions']} · PDF / EPUB / ZIP</span>{sort_opts}</div>{"".join(cards)}'
  page_title=esc(detail['title']) if detail else title if reading is not None else label
- reading_nav=(f'<a href="{base+hall_paths[lang]}">{"Книжный зал" if ru else "Book hall"}</a>'
+ reading_nav=(f'<a href="{base+hall_paths[lang]}">{ui['bookhall']}</a>'
               if reading is not None else f'<a href="{reading_path}">{reading_label}</a>')
- return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(intro)}"><meta name="theme-color" content="#f7f0e5"><title>{page_title} · Eternal Cycle Publishing</title><link rel="stylesheet" href="{base}assets/gallery.css"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="en" href="{base+language_paths["en"]}"><link rel="alternate" hreflang="ru" href="{base+language_paths["ru"]}"><link rel="alternate" hreflang="x-default" href="{base+language_paths["en"]}"></head><body><a class="skip" href="#collection">{'К книгам' if ru else 'Skip to books'}</a><header><div class="shell masthead"><a class="brand" href="{base}"><span>Eternal Cycle Publishing</span><small>{'Книжная галерея' if ru else 'Book gallery'}</small></a><nav aria-label="{'Язык книг' if ru else 'Book language'}"><a href="{base+language_paths["en"]}" lang="en" {'' if ru else 'aria-current="page"'}>English</a><a href="{base+language_paths["ru"]}" lang="ru" {'aria-current="page"' if ru else ''}>Русский</a>{reading_nav}</nav></div></header><main class="shell"><section class="intro"><div class="eyebrow">{'Открытая книжная галерея' if ru else 'An open book gallery'} · 2026</div><h1>{title}</h1><p>{intro}</p></section><div id="collection">{collection}</div></main><footer><div class="shell"><span>© 2026 {'Евгений Тюркин · Вечный цикл' if ru else 'Evgeniy Tyurkin · Eternal Cycle Publishing'}</span><a href="https://github.com/etyurkin/eternal-cycle-publishing">{'Исходный каталог на GitHub' if ru else 'Source catalogue on GitHub'}</a></div><div class="shell rights">{'Бесплатное скачивание не означает разрешения на коммерческое переиздание.' if ru else 'Free downloads do not grant commercial republication rights.'}</div></footer></body></html>'''
+ return f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(intro)}"><meta name="theme-color" content="#f7f0e5"><title>{page_title} · Eternal Cycle Publishing</title><link rel="stylesheet" href="{base}assets/gallery.css"><link rel="canonical" href="{canonical}"><link rel="alternate" hreflang="en" href="{base+language_paths["en"]}"><link rel="alternate" hreflang="ru" href="{base+language_paths["ru"]}"><link rel="alternate" hreflang="fr" href="{base+hall_paths["fr"]}"><link rel="alternate" hreflang="es" href="{base+hall_paths["es"]}"><link rel="alternate" hreflang="x-default" href="{base+language_paths["en"]}"></head><body><a class="skip" href="#collection">{ui['skip']}</a><header><div class="shell masthead"><a class="brand" href="{base}"><span>Eternal Cycle Publishing</span><small>{ui['gallery']}</small></a><nav aria-label="{ui['lang']}"><a href="{base+hall_paths["en"]}" lang="en" {'aria-current="page"' if lang=='en' else ''}>English</a><a href="{base+hall_paths["ru"]}" lang="ru" {'aria-current="page"' if lang=='ru' else ''}>Русский</a><a href="{base+hall_paths["fr"]}" lang="fr" {'aria-current="page"' if lang=='fr' else ''}>Français</a><a href="{base+hall_paths["es"]}" lang="es" {'aria-current="page"' if lang=='es' else ''}>Español</a>{reading_nav}</nav></div></header><main class="shell"><section class="intro"><div class="eyebrow">{ui['eyebrow']} · 2026</div><h1>{title}</h1><p>{intro}</p></section><div id="collection">{collection}</div></main><footer><div class="shell"><span>© 2026 {ui['footer']}</span><a href="https://github.com/etyurkin/eternal-cycle-publishing">{ui['sourcecat']}</a></div><div class="shell rights">{ui['rights']}</div></footer></body></html>'''
 
 def build(source,output,base):
  source=source.resolve()
@@ -175,13 +199,13 @@ def build(source,output,base):
   copies[b['cover']]=safe(ROOT/'gallery',b['cover'])
  expected_pairs=set(latest)
  for b in books:b['updated']=last_modified(source,b)
- extra=open_state_cards()
+ extra=source_cards(catalog)
  for b in extra:b['updated']=last_modified(source,b)
  all_books=books+extra
  if pairs!=expected_pairs:raise ValueError('Gallery must represent every approved language edition')
  reading=recommendations.load(ROOT/'gallery/recommendations.json')
  reading_pages={lang:path+'index.html' for lang,path in recommendations.PATHS.items()}
- expected=set(copies)|set(reading_pages.values())|{'index.html','en/index.html','ru/index.html','.nojekyll'}|{book_page(b) for b in all_books}
+ expected=set(copies)|set(reading_pages.values())|{'index.html','en/index.html','ru/index.html','fr/index.html','es/index.html','.nojekyll'}|{book_page(b) for b in all_books}
  if output.exists():
   if any(p.is_symlink() for p in output.rglob('*')):raise ValueError('Symlink inside output')
   extras={str(p.relative_to(output)) for p in output.rglob('*') if p.is_file()}-expected
@@ -191,7 +215,7 @@ def build(source,output,base):
   if dest.is_symlink():raise ValueError('Symlink output')
   shutil.copyfile(src,dest)
  # Retain /en/ as an English alias for previously shared links.
- for lang,rel in [('en','index.html'),('en','en/index.html'),('ru','ru/index.html')]:
+ for lang,rel in [('en','index.html'),('en','en/index.html'),('ru','ru/index.html'),('fr','fr/index.html'),('es','es/index.html')]:
   target=output/rel;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(render(lang,all_books,source,base),encoding='utf-8')
  for b in all_books:
   target=output/book_page(b);target.parent.mkdir(parents=True,exist_ok=True);target.write_text(render(b['language'],[b],source,base,detail=b),encoding='utf-8')

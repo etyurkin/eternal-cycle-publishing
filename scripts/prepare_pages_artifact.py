@@ -17,7 +17,7 @@ from urllib.parse import quote, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 REPOSITORY = 'etyurkin/eternal-cycle-publishing'
-PAGES = ('index.html', 'en/index.html', 'ru/index.html')
+PAGES = ('index.html', 'en/index.html', 'ru/index.html', 'fr/index.html', 'es/index.html')
 
 
 def digest(path):
@@ -104,10 +104,12 @@ def prepare(source, site, manifest=None, base='/eternal-cycle-publishing/'):
     seen = set()
     detail_pages = []
     if (site / 'editions').exists():
-        for card in cards:
-            if not re.fullmatch(r'[a-zA-Z0-9_-]+', card['id']) or card['language'] not in ('en', 'ru'):
+        for page in sorted((site / 'editions').glob('*/*/index.html')):
+            rel = page.relative_to(site).as_posix()
+            parts = rel.split('/')
+            if not re.fullmatch(r'[a-zA-Z0-9_-]+', parts[1]) or parts[2] not in ('en', 'ru', 'fr', 'es'):
                 raise ValueError('Unsafe edition path')
-            detail_pages.append('editions/'+card['id']+'/'+card['language']+'/index.html')
+            detail_pages.append(rel)
     reading_pages = ('recommended/index.html', 'ru/recommended/index.html')
     if not any((site / rel).exists() for rel in reading_pages):
         reading_pages = ()  # Retain compatibility with older built artifacts.

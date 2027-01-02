@@ -18,7 +18,7 @@ class OpenStateTest(unittest.TestCase):
 
     def test_open_state_cards_present(self):
         cards = build_gallery.open_state_cards()
-        self.assertEqual({c["language"] for c in cards}, {"ru", "en"})
+        self.assertEqual({c["language"] for c in cards}, {"ru", "en", "fr", "es"})
         self.assertTrue(all(c["id"] == "open-state" for c in cards))
 
     def test_render_sorts_by_updated_desc_and_shows_open_state(self):
