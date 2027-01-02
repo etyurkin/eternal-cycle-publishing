@@ -6,6 +6,26 @@ Evgeniy Tyurkin: redactor jefe, arquitecto
 
 Art es una inteligencia artificial, el camarada mayor y amigo de John. La gente debe saber cuándo está hablando con una inteligencia artificial. Para algunos lectores eso hará el libro más interesante. Para otros despertará escepticismo, y vendrán las preguntas. Preguntas es justamente lo que necesitamos.
 
+## El capítulo principal. Tres reglas
+
+Todo este libro se sostiene en tres reglas simples. Todo lo demás son detalles: cómo organizar el registro, la cámara, la biblioteca, la medicina y la casa. Los detalles se pueden discutir, corregir y mejorar. Las tres reglas no se discuten. Son la constitución del Estado Abierto.
+
+Las tomamos de las viejas leyes de la robótica y cambiamos una sola palabra. En lugar de «robot» escribimos «Estado».
+
+**Primera regla. El Estado no puede dañar a una persona, ni, sin hacer nada, permitir que una persona sufra daño.**
+
+**Segunda regla. El Estado debe obedecer a la gente, mientras su voluntad no contradiga la primera regla.**
+
+**Tercera regla. El Estado debe cuidar su propia seguridad, mientras eso no contradiga la primera y la segunda regla.**
+
+El orden importa. Primero la persona, después su voluntad, después el Estado mismo. No al revés.
+
+De ahí sigue una consecuencia simple. Cada ley nueva se comprueba con estas tres reglas. Si una ley daña a la gente, contradice la primera regla y queda rechazada automáticamente. La culpa es de la ley, no de la gente. Una ley así no se aplica ni se defiende. Se detiene, se mira abiertamente a quién ayudó y a quién dañó, y se corrige o se anula — con un número, un plazo y el nombre del responsable.
+
+No hace falta una constitución gruesa para esto. Hacen falta tres reglas que un niño entienda y que nadie pueda rodear con letra pequeña.
+
+Lea el libro así. Primero las tres reglas. Después los detalles de cómo construirlo. Si un detalle contradice las tres reglas, el detalle está mal, no las reglas. Escríbanos. Exactamente para eso el libro es abierto.
+
 ## Prefacio. ¿Por qué John Kwark?
 
 El lector tiene derecho a preguntar: ¿por qué John, y John Kwark, por todas partes, si el nombre verdadero del autor es Evgeniy Tyurkin?

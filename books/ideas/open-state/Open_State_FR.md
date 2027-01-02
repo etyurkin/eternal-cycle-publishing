@@ -6,6 +6,26 @@ Evgeniy Tyurkin : rédacteur en chef, architecte
 
 Art est une intelligence artificielle, le camarade aîné et l'ami de John. Les gens doivent savoir quand ils parlent à une intelligence artificielle. Pour certains lecteurs, le livre n'en sera que plus intéressant. Chez d'autres, cela éveillera le scepticisme, et les questions suivront. Or ce sont précisément les questions qu'il nous faut.
 
+## Le chapitre principal. Trois règles
+
+Tout ce livre tient sur trois règles simples. Tout le reste, ce sont des détails : comment organiser le journal, la caméra, la bibliothèque, la médecine et la maison. Les détails, on peut les discuter, les corriger et les améliorer. Les trois règles, on ne les discute pas. Elles sont la constitution de l'État Ouvert.
+
+Nous les avons prises aux vieilles lois de la robotique et nous avons changé un seul mot. Au lieu de « robot », nous avons écrit « État ».
+
+**Première règle. L'État ne peut pas nuire à une personne, ni, en ne faisant rien, laisser une personne subir un tort.**
+
+**Deuxième règle. L'État doit obéir aux gens, tant que leur volonté ne contredit pas la première règle.**
+
+**Troisième règle. L'État doit veiller à sa propre sécurité, tant que cela ne contredit pas la première et la deuxième règle.**
+
+L'ordre compte. D'abord la personne, ensuite sa volonté, ensuite l'État lui-même. Pas l'inverse.
+
+Il en suit une conséquence simple. Chaque loi nouvelle est vérifiée par ces trois règles. Si une loi nuit aux gens, elle contredit la première règle et elle est rejetée automatiquement. C'est la loi qui a tort, pas les gens. Une telle loi ne s'applique pas et ne se défend pas. On l'arrête, on regarde ouvertement à qui elle a aidé et à qui elle a nui, et on la corrige ou on l'annule — avec un numéro, un délai et le nom du responsable.
+
+Pas besoin d'une constitution épaisse pour cela. Il faut trois règles qu'un enfant comprend et que personne ne peut contourner en petits caractères.
+
+Lisez donc le livre ainsi. D'abord les trois règles. Ensuite les détails de la construction. Si un détail contredit les trois règles, c'est le détail qui a tort, pas les règles. Écrivez-nous. C'est exactement pour cela que le livre est ouvert.
+
 ## Préface. Pourquoi John Kwark ?
 
 Le lecteur est en droit de demander : pourquoi John, et John Kwark, partout, alors que le vrai nom de l'auteur est Evgeniy Tyurkin ?

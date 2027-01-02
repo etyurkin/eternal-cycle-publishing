@@ -6,6 +6,26 @@ Evgeniy Tyurkin: chief editor, architect
 
 Art is an artificial intelligence, John's senior comrade and friend. People should know when they are talking to an artificial intelligence. For some readers that will make the book more interesting. For others it will raise skepticism, and questions will follow. Questions are exactly what we need.
 
+## The Main Chapter. Three Rules
+
+This whole book rests on three simple rules. Everything else in it is detail: how to arrange the journal, the camera, the library, medicine, and the house. Details can be argued, corrected, and improved. The three rules cannot be argued. They are the constitution of the Open State.
+
+We took them from the old laws of robotics and changed one word. Instead of “robot” we wrote “state.”
+
+**First rule. The state may not harm a person, or by doing nothing allow a person to be harmed.**
+
+**Second rule. The state must obey people, so long as their will does not contradict the first rule.**
+
+**Third rule. The state must look after its own safety, so long as that does not contradict the first and second rules.**
+
+The order matters. First the person, then the person's will, then the state itself. Not the other way around.
+
+A simple consequence follows. Every new law is checked against these three rules. If a law harms people, it contradicts the first rule and is rejected automatically. The law is at fault, not the people. Such a law is not applied and not defended. It is stopped, examined openly — whom it helped and whom it harmed — and corrected or repealed, with a number, a deadline, and the name of the person responsible.
+
+No thick constitution is needed for this. What is needed is three rules a child can understand and nobody can walk around in small print.
+
+So read the book this way. First the three rules. Then the details of how to build it. If a detail contradicts the three rules, the detail is wrong, not the rules. Write to us about it. That is exactly why the book is open.
+
 ## Preface. Why John Kwark?
 
 A reader is entitled to ask: why John, and John Kwark, everywhere, when the author's real name is Evgeniy Tyurkin?
