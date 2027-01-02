@@ -970,6 +970,54 @@ L'intégrité du système est vérifiée par somme de contrôle. Les nœuds du r
 
 Une personne dans ce système a deux vies, comme dans l'entreposage des choses : une vie personnelle et une vie d'État. La personnelle est fermée par son mot de passe et visible de personne. Celle d'État est ouverte exactement dans la mesure où la personne s'adresse à l'État. L'assistant appartient à la personne, sa mémoire voyage avec elle, et la pilule d'humanité et l'histoire de la maison vivent dans le cœur, pas dans une instruction que quelqu'un peut réécrire discrètement.
 
+## Chapitre 29. Une seule loi de transparence
+
+Tous les systèmes vivent de paperasse. Ils aiment les formulaires, les lois et les tampons. L'État Ouvert ne leur demande pas d'être plus gentils. Il ajoute une seule loi, simple à comprendre : la loi de transparence.
+
+Chaque demande d'un habitant reçoit un numéro. Chaque réponse aussi. Le même numéro suit la demande partout : chez l'habitant, chez le fonctionnaire, quand on la transmet à un collègue, quand on répond. Comme le numéro d'un colis, mais pour l'État. Ce n'est pas un moyen de surveiller une personne. C'est le numéro d'un dossier, le même pour tout le monde.
+
+Dans chaque lettre, il y a le logo de l'État Ouvert. Ce logo vient du serveur de l'État, et son adresse contient le numéro de la demande. Quand on ouvre la lettre, le serveur écrit l'heure exacte, à la milliseconde près : quelle demande, quand, ouverte par qui, transmise quand, répondue quand. On voit tout le chemin.
+
+Mais une image seule ne prouve rien. Un aperçu, une secrétaire ou un programme peuvent ouvrir la lettre. Le logo est donc seulement le signe visible. La preuve, c'est l'ensemble : le journal du serveur, la signature du fonctionnaire à chaque action, et une histoire qu'on ne peut pas changer. Ouvert : une ligne dans le journal. Transmis : une ligne. Répondu : une ligne avec un nom et une heure. Un appel au sujet du dossier est lié au même numéro.
+
+Alors la grande excuse disparaît : « nous n'avons rien reçu », « la lettre n'est pas arrivée », « le médecin est occupé, on vous écrira ». Le courrier sait déjà quand le serveur a accepté la lettre et quand elle a été livrée. L'État Ouvert montre simplement ce chemin à la personne concernée.
+
+Les priorités ne dépendent pas de l'humeur d'un fonctionnaire. Le système les calcule : le délai, le danger, l'âge du dossier, le nombre de personnes touchées. Si une lettre arrive à neuf heures du matin et n'est traitée que cinq heures plus tard, alors que des dossiers moins urgents passent avant, un signal rouge apparaît. Une question simple va au fonctionnaire concerné : à quoi le temps a-t-il servi ? Pas une accusation. Une question avec des chiffres. Il répond dans le même journal. Si cela se répète, il n'est pas à sa place, et on le voit par les faits, pas par les rumeurs.
+
+L'histoire des demandes est gardée dans un journal partagé entre tous les nœuds. Chaque ligne a une somme de contrôle. On ne peut pas réécrire le passé. Personne ne pourra dire plus tard que quelque chose n'a pas eu lieu, ou que quelque chose a eu lieu alors que non. On peut retrouver l'image exacte d'une milliseconde d'un jour donné, avec la vidéo, le son et les autres traces dont parle le chapitre suivant.
+
+Une loi de transparence vaut plus que cent lois sur la bonne foi. La bonne foi ne se vérifie pas. Un chemin, oui.
+
+## Chapitre 30. La caméra vers laquelle on vient soi-même
+
+Si des caméras sont déjà dans la ville pour la sécurité, pourquoi ne pas les utiliser honnêtement : pour garder la mémoire des événements, pas pour surveiller les habitants ? Dans l'État Ouvert, la caméra est peinte en couleur vive. Tout le monde voit où elle est et dans quelle direction elle regarde. Une caméra cachée est une arme du système contre la personne. Une caméra visible fait partie de la mémoire de la ville.
+
+On ne masque pas les visages et on ne coupe pas l'enregistrement. Masquer une personne qui passait par là, c'est changer l'histoire : on a enlevé quelqu'un du passé. Et dans cent ans, un descendant cherchera son ancêtre. Il aura une vieille photo gardée par sa mère ou sa grand-mère. Il la donnera à l'assistant de l'État Ouvert, et la recherche se fera dans l'archive : voici votre ancêtre, il passait ici à telle heure, il vivait dans ce quartier, voici ses enfants et ses petits-enfants. On ne peut les contacter qu'avec leur accord : le système transmet la demande, la personne décide elle-même. Si le visage avait été masqué, on ne l'aurait jamais retrouvé. Une histoire dont on a retiré les gens n'est plus une histoire.
+
+Garder l'enregistrement entier ne veut pas dire que n'importe qui peut tout regarder. L'accès est le même pour l'habitant et pour l'État, et chaque ouverture d'un enregistrement est écrite dans le journal avec un numéro de demande. On n'efface pas le passé, mais on ne le distribue pas sans trace.
+
+Cette caméra renverse l'observation. Aujourd'hui, la caméra dit à la personne : « nous te voyons ». Dans l'État Ouvert, la personne dit à la caméra : « souviens-toi de moi ». On vient le jour de son anniversaire dans une rue connue, on s'embrasse, on crie « bonjour » à la caméra. Un an plus tard, on revient à ce moment exact et on le regarde. On a jonglé ou joué de la guitare devant elle, et c'est resté dans l'histoire de l'État pour toujours. Pas une preuve contre quelqu'un. L'album de famille de la ville.
+
+Cela ne tue pas les téléphones. Cela tue la dispute « je n'ai jamais dit ça ». Pourquoi porter sa propre caméra si la ville se souvient déjà ? On arrive dans un autre pays construit de la même façon, on demande ses photos aux caméras, l'assistant choisit les meilleurs angles et monte un film : deux semaines à Paris, une promenade en voiture ouverte, la rue où l'on marchait. Les disputes se règlent par les faits : on revient en arrière et on regarde ce qui s'est vraiment passé, au lieu de presser l'autre et d'inventer une histoire.
+
+L'archive sert aussi la ville. On voit comment les maisons et les rues ont été reconstruites, qui en était responsable, comment l'architecture a changé et pourquoi. On voit comment un chantier s'est déroulé, quelles petites entreprises ont souffert et si on les a dédommagées. Les données sont recueillies automatiquement, pas par des plaintes dix ans plus tard. L'architecte qui veut rendre la ville plus belle travaille sous les yeux de l'histoire. Cela discipline mieux que n'importe quel contrôle.
+
+Une caméra vers laquelle on vient soi-même ne fait pas peur. Celle qu'on ne connaît pas, oui.
+
+## Chapitre 31. La loi comme code
+
+Il faut traiter les lois d'un pays comme du code de programme. Parce qu'un autre pays peut attaquer les lois comme on attaque un programme. On trouve un trou, et on s'en sert pendant des années, pendant que les propriétaires du système se disputent pour savoir si le trou existe.
+
+Exemple de trou : les organisations à but non lucratif ne sont interdites par personne et vraiment vues par personne. Un pays étranger peut s'en servir pour élever les enfants comme il le veut, lui, et non comme le veut ton pays, et préparer le terrain pour des révoltes. Ce n'est pas la liberté de s'associer. C'est une brèche dans la sécurité de l'État. Dans l'État Ouvert, cette brèche ne doit pas exister. Mais on la ferme par la lumière, pas par une interdiction aveugle : qui paie, qui dirige, l'argent de qui et dans quel but, tout est dans le journal ouvert, avec les numéros de demande du chapitre 29. Une association de gens honnêtes ne souffre pas de la lumière. Seule l'opération des autres en souffre.
+
+L'assistant de l'État voit l'ensemble des lois et repère les trous avant les gens, comme un contrôle de sécurité repère une faille dans le code. Il propose une réparation : enlever une loi inutile, ajouter celle qui manque, changer celle qui a un trou. La proposition va dans le dépôt ouvert, les gens en discutent par propositions de changement, comme au chapitre 10, et décident eux-mêmes. Si la question est grande, un référendum. Si une région veut se séparer et construire son petit État selon les principes de l'État Ouvert, ce sont aussi les gens qui décident, en pleine lumière, pas des bureaux dans le noir.
+
+L'intelligence artificielle n'écrit pas les lois à la place des gens. Elle rend le système plus simple et prévoit les conséquences, comme un ingénieur prévoit la charge sur un pont. Une loi que les gens ne comprennent pas ne passe pas l'épreuve de l'élève de dixième année. Une loi qu'on ne peut pas vérifier dans le journal ne passe pas l'épreuve de la transparence.
+
+Le contact direct du chapitre 25 se referme ici en cercle. La personne ne demande pas à un parti de porter sa pensée vers le haut. Elle dépose elle-même sa proposition de changement et voit son numéro, son délai, le nom du responsable et toutes les réponses. L'État lui répond à elle, pas à son représentant. Un parti peut discuter et convaincre, mais il ne peut plus se placer entre la personne et la loi et faire payer le passage.
+
+Un État digne se construit par la discussion, pas en hochant la tête. La loi comme code, l'histoire sans retouches, la caméra sans masque et la demande avec un numéro forment un seul système. On ne peut pas l'acheter avec des promesses, et on ne peut pas le réécrire après coup.
+
 ## Finale. Avez-vous lu le livre ?
 
 La réponse à la question du livre est simple : avez-vous lu le livre ? Sinon, veuillez le lire, puis posez vos questions. Et de préférence après avoir compris ce que vous avez lu.

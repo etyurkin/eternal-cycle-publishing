@@ -970,6 +970,54 @@ La integridad del sistema se comprueba por suma de comprobación. Los nodos de l
 
 Una persona en este sistema tiene dos vidas, como en el almacenamiento de cosas: una vida personal y una vida estatal. La personal está cerrada por su contraseña y visible para nadie. La estatal está abierta exactamente hasta donde la persona se dirige al Estado. El asistente pertenece a la persona, su memoria viaja con ella, y la píldora de humanidad y el historial de la casa viven en el núcleo, no en una instrucción que alguien pueda reescribir en silencio.
 
+## Capítulo 29. Una sola ley de transparencia
+
+Todos los sistemas viven de papeles. Les gustan los formularios, las leyes y los sellos. El Estado Abierto no les pide que sean más amables. Añade una sola ley, fácil de entender: la ley de transparencia.
+
+Cada petición de un vecino recibe un número. Cada respuesta también. El mismo número sigue a la petición a todas partes: con el vecino, con el funcionario, cuando se pasa a un compañero, cuando se responde. Como el número de un paquete, pero para el Estado. No es una forma de vigilar a una persona. Es el número de un expediente, el mismo para todos.
+
+En cada carta está el logotipo del Estado Abierto. Ese logotipo viene del servidor del Estado, y su dirección contiene el número de la petición. Cuando se abre la carta, el servidor escribe la hora exacta, hasta el milisegundo: qué petición, cuándo, abierta por quién, pasada cuándo, respondida cuándo. Se ve todo el camino.
+
+Pero una imagen sola no prueba nada. Una vista previa, una secretaria o un programa pueden abrir la carta. Por eso el logotipo es solo la señal visible. La prueba es el conjunto: el registro del servidor, la firma del funcionario en cada acción y una historia que no se puede cambiar. Abierto: una línea en el registro. Pasado a otro: una línea. Respondido: una línea con nombre y hora. Una llamada sobre el expediente queda ligada al mismo número.
+
+Entonces desaparece la gran excusa: «no recibimos nada», «la carta no llegó», «el médico está ocupado, ya le escribiremos». El correo ya sabe cuándo el servidor aceptó la carta y cuándo fue entregada. El Estado Abierto simplemente muestra ese camino a la persona a la que le importa.
+
+Las prioridades no dependen del humor de un funcionario. El sistema las calcula: el plazo, el peligro, la edad del expediente, cuántas personas toca la decisión. Si una carta llega a las nueve de la mañana y no se trata hasta cinco horas después, mientras expedientes menos urgentes pasan antes, aparece una señal roja. Una pregunta sencilla va al funcionario: ¿en qué se gastó el tiempo? No una acusación. Una pregunta con cifras. Responde en el mismo registro. Si se repite, no está en su sitio, y se ve por los hechos, no por los rumores.
+
+La historia de las peticiones se guarda en un registro compartido entre todos los nodos. Cada línea tiene una suma de comprobación. No se puede reescribir el pasado. Nadie podrá decir después que algo no ocurrió, o que ocurrió algo que no ocurrió. Se puede recuperar la imagen exacta de un milisegundo de un día concreto, con el vídeo, el sonido y las demás huellas de las que habla el capítulo siguiente.
+
+Una ley de transparencia vale más que cien leyes sobre la buena fe. La buena fe no se puede comprobar. Un camino, sí.
+
+## Capítulo 30. La cámara a la que la gente viene por sí misma
+
+Si ya hay cámaras en la ciudad por seguridad, ¿por qué no usarlas con honestidad: para guardar la memoria de los hechos, no para vigilar a los vecinos? En el Estado Abierto, la cámara está pintada de un color vivo. Todos ven dónde está y hacia dónde mira. Una cámara oculta es un arma del sistema contra la persona. Una cámara visible forma parte de la memoria de la ciudad.
+
+No se tapan las caras y no se corta la grabación. Tapar a una persona que pasaba por ahí es cambiar la historia: se ha quitado a alguien del pasado. Y dentro de cien años, un descendiente buscará a su antepasado. Tendrá una foto vieja guardada por su madre o su abuela. Se la dará al asistente del Estado Abierto y la búsqueda se hará en el archivo: aquí está su antepasado, pasaba por aquí a tal hora, vivía en este barrio, aquí están sus hijos y sus nietos. Solo se puede contactar con ellos con su acuerdo: el sistema pasa la petición y la persona decide por sí misma. Si la cara hubiera estado tapada, nunca se le habría encontrado. Una historia de la que se ha retirado a la gente ya no es historia.
+
+Guardar la grabación entera no significa que cualquiera pueda mirarlo todo. El acceso es el mismo para el vecino y para el Estado, y cada apertura de una grabación se escribe en el registro con un número de petición. No se borra el pasado, pero tampoco se reparte sin huella.
+
+Esta cámara da la vuelta a la observación. Hoy la cámara dice a la persona: «te vemos». En el Estado Abierto, la persona dice a la cámara: «acuérdate de mí». Uno viene el día de su cumpleaños a una calle conocida, se abraza, grita «hola» a la cámara. Un año después vuelve a ese momento exacto y lo mira. Hizo malabares o tocó la guitarra delante de ella, y quedó en la historia del Estado para siempre. No una prueba contra nadie. El álbum familiar de la ciudad.
+
+Esto no mata los teléfonos. Mata la discusión «yo nunca dije eso». ¿Para qué llevar tu propia cámara si la ciudad ya recuerda? Llegas a otro país construido igual, pides tus fotos a las cámaras, el asistente elige los mejores ángulos y monta una película: dos semanas en París, un paseo en coche abierto, la calle por la que caminabas. Las disputas se resuelven con hechos: se rebobina y se mira lo que pasó de verdad, en lugar de presionar al otro e inventar una historia.
+
+El archivo también sirve a la ciudad. Se ve cómo se reconstruyeron las casas y las calles, quién era responsable, cómo cambió la arquitectura y por qué. Se ve cómo fue una obra, qué pequeños negocios sufrieron y si se les compensó. Los datos se recogen automáticamente, no por quejas diez años después. El arquitecto que quiere hacer la ciudad más hermosa trabaja ante los ojos de la historia. Eso disciplina mejor que cualquier control.
+
+Una cámara a la que la gente viene por sí misma no da miedo. La que nadie conoce, sí.
+
+## Capítulo 31. La ley como código
+
+Hay que tratar las leyes de un país como código de programa. Porque otro país puede atacar las leyes como se ataca un programa. Se encuentra un agujero y se usa durante años, mientras los dueños del sistema discuten si el agujero existe.
+
+Ejemplo de agujero: las organizaciones sin fines de lucro no están prohibidas por nadie y nadie las ve de verdad. Un país extranjero puede usarlas para educar a los niños como quiere él, y no como quiere tu país, y preparar el terreno para revueltas. Eso no es libertad de asociación. Es una brecha en la seguridad del Estado. En el Estado Abierto esa brecha no debe existir. Pero se cierra con luz, no con una prohibición ciega: quién paga, quién dirige, dinero de quién y con qué fin, todo está en el registro abierto, con los números de petición del capítulo 29. Una asociación de gente honesta no sufre con la luz. Solo sufre la operación de otros.
+
+El asistente del Estado ve el conjunto de las leyes y descubre los agujeros antes que la gente, como un control de seguridad descubre una falla en el código. Propone una reparación: quitar una ley inútil, añadir la que falta, cambiar la que tiene un agujero. La propuesta va al depósito abierto, la gente la discute con propuestas de cambio, como en el capítulo 10, y decide por sí misma. Si la cuestión es grande, un referéndum. Si una región quiere separarse y construir su pequeño Estado según los principios del Estado Abierto, también lo decide la gente, a plena luz, no oficinas en la oscuridad.
+
+La inteligencia artificial no escribe las leyes en lugar de la gente. Hace el sistema más sencillo y prevé las consecuencias, como un ingeniero prevé la carga sobre un puente. Una ley que la gente no entiende no pasa la prueba del alumno de décimo curso. Una ley que no se puede comprobar en el registro no pasa la prueba de la transparencia.
+
+El contacto directo del capítulo 25 se cierra aquí en círculo. La persona no pide a un partido que lleve su pensamiento hacia arriba. Presenta ella misma su propuesta de cambio y ve su número, su plazo, el nombre del responsable y todas las respuestas. El Estado le responde a ella, no a su representante. Un partido puede discutir y convencer, pero ya no puede ponerse entre la persona y la ley y cobrar por el paso.
+
+Un Estado digno se construye discutiendo, no asintiendo con la cabeza. La ley como código, la historia sin retoques, la cámara sin máscara y la petición con número forman un solo sistema. No se puede comprar con promesas, y no se puede reescribir después.
+
 ## Final. ¿Has leído el libro?
 
 La respuesta a la pregunta del libro es simple: ¿has leído el libro? Si no, por favor léelo, y luego haz tus preguntas. Y preferiblemente después de entender lo que has leído.

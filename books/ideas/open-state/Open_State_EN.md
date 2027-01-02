@@ -970,6 +970,54 @@ The integrity of the system is checked by checksum. The nodes of the network exc
 
 A person in this system has two lives, as in the storage of things: a personal life and a state life. The personal one is closed by his password and visible to nobody. The state one is open exactly as far as the person turns to the state. The assistant belongs to the person, its memory travels with him, and the humanity pill and the history of the house live in the core, not in an instruction someone can quietly rewrite.
 
+## Chapter 29. One Transparency Law
+
+Every system is built on bureaucracy. Bureaucracies love paper, laws, and stamps. So the Open State does not argue with bureaucracy on its own field, and does not ask officials to become kinder. It introduces one law that bureaucracy understands better than anything: a transparency law.
+
+Every request from a resident to the system, and every answer from the system to the resident, receives a mandatory request identifier. Not a hidden mark on one person, and not surveillance of him, but a case number that is the same for everyone: for the resident, for the official, for forwarding inside the institution, and for the answer back. Like a parcel number, only for the state.
+
+Every letter carries the Open State logo. The logo is served from the state's server, and the request identifier is built into its address. When the letter is opened, the server records the time to the millisecond: which request, when, opened by whom, when forwarded, when answered. This is ordinary monitoring of a message from one source to another, so that the whole trail is visible.
+
+But a picture alone proves nothing: a preview, a secretary, or a checking program can open a letter. So the logo is only the visible sign. The proof comes from the chain: the mail server's journal, the official's signature on each action, and a history that cannot be changed. Opened — an entry. Forwarded — an entry. Answered — an entry with a name and a time. A phone call about the case is tied to the request number.
+
+Then the system's main excuse disappears: "we never received it," "the letter did not arrive," "the doctor is busy, we will write to you." Mail already knows when the server accepted a letter and when it was delivered. The Open State simply makes that trail visible to the person it concerns.
+
+Priorities are set not by a particular official's mood, but by the system from the context: deadline, danger, age of the case, how many people the decision touches. If a letter was in the inbox at nine in the morning and was processed five hours later while lower-priority work went first, a red signal appears and a concrete question goes to a concrete official: what was the time spent on? Not an accusation in advance, but a question with figures. The official answers in the same journal. If he repeatedly does not follow the priorities, he is in the wrong place, and that is visible not from rumours but from the trail.
+
+The history of requests is kept in a distributed ledger that cannot be rewritten after the fact. Every entry carries a checksum, and copies live at every node. That is how the past is frozen: nobody can later say that something never happened, or that something happened which did not. From the ledger, the exact picture is restored to a particular millisecond of a particular day — together with video, audio, and the other traces the next chapter is about.
+
+One transparency law is stronger than a hundred laws about good faith. Good faith cannot be checked. A trail can.
+
+## Chapter 30. The Camera People Come to Themselves
+
+If cameras already stand across the city for safety, why not use them honestly — for a chronology of events, not for watching residents? In the Open State, a camera is marked in a bright colour: everyone sees where it is and which way it looks. A hidden camera is the system's instrument against a person. A visible camera is part of the city's memory.
+
+The recording is not masked and not cut. Masking a person who walked past and gave no consent means modifying history: we removed a personality from the record. And a hundred years later, a descendant tries to find a relative. A photograph survived, handed down from his mother or grandmother. He gives it to the Open State assistant, and the search runs through the archive: here is your relative, he walked here at such a time, he lived in this district, here are his children and grandchildren. Contact is possible only by mutual consent: the system passes the request, and the person decides himself. If the face had been masked, finding him would have been impossible. A history with people cut out of it stops being history.
+
+The wholeness of the recording does not mean that anyone can watch anything. Access to the archive is the same for a resident and for the state, and every opening of a recording is itself entered in the journal under a request number. The past is not erased, but neither is it handed out without a trail.
+
+Such a camera turns observation upside down. Today the camera says to a person: "we see you." In the Open State, the person says to the camera: "remember me." He came on his birthday to a known street, embraced, kissed, shouted "hello" into the camera — a year later he rewinds to that very moment and watches. He recorded himself juggling or playing the guitar, and it stayed in the history of the state forever. Not evidence, but the city's family album.
+
+This kills not telephones, but the argument "I never said that." Why carry your own camera to capture a moment if the city already remembers? You arrive in another country built the same way and request your photographs from its cameras; the assistant picks the best angles and edits a film: two weeks in Paris, a ride in an open car, the street you walked down. Disputes between people are settled by facts: you can rewind and see what really happened, instead of psychological pressure and an invented story.
+
+The archive serves the city too. It shows how houses and streets were rebuilt, who was responsible, how the architecture changed and why. It shows how construction went, which small businesses suffered, and whether they were compensated: the data is gathered by the system automatically, not from complaints ten years later. An architect who thinks about how to make the city more beautiful works before the eyes of history — and that disciplines better than any supervision.
+
+A camera people come to themselves does not frighten. A camera nobody knows about does.
+
+## Chapter 31. Law as Code
+
+A country's legislation must be treated as program code. Because legislation can be attacked by other countries exactly the way program systems are attacked. A hole is found — and used for years, while the owners of the system argue about whether the hole exists.
+
+An example of a hole: non-profit organizations are banned by nobody and properly seen by nobody. A foreign country can use such organizations to raise children the way it needs, not the way your country needs, and to prepare the ground for revolts and revolutions. That is not freedom of association; it is a breach in the security of the state. In the Open State there must be no such breach — but it is closed not by a blind ban, but by transparency: who finances it, who runs it, whose money and for what purpose, all in the open journal with the request identifiers of Chapter 29. An association of honest people does not suffer from light. Only someone else's operation does.
+
+The state's assistant holds the whole picture of the laws and sees holes before people do, the way a security audit sees a vulnerability in code. It proposes a fix: remove a law that is not needed, insert one that is missing, change the one with the hole in it. The proposal goes into the open repository, people discuss it through proposed changes, as in Chapter 10, and decide themselves. If the question is large, a referendum. If a region wants to separate and build its own mini-state on Open State principles, people decide that too, in full transparency, not cabinets in the dark.
+
+Artificial intelligence does not write laws instead of people. It optimizes the system and predicts consequences, the way an engineer predicts the load on a bridge. A law people do not understand will not pass the grade-ten student's test. A law that cannot be checked against the journal will not pass the transparency test.
+
+Direct contact from Chapter 25 closes into a ring here. A person does not ask a party to carry his thought upward. He submits a proposed change himself and sees its number, its deadline, the name of the person responsible, and every answer. The state answers him, not his representative. A party may argue and persuade, but it can no longer stand between a person and the law and charge for passage.
+
+A worthy state is built by argument, not by nodding along. Law as code, history without edits, a camera without masking, and a request with a number are one system. It cannot be bought with promises, and it cannot be rewritten after the fact.
+
 ## Finale. Have You Read the Book?
 
 The answer to the question from the book is simple: have you read the book? If not, please read it, and then ask your questions. And preferably after understanding what you have read.
