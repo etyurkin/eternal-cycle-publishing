@@ -73,7 +73,7 @@ class WorkflowSafetyTests(unittest.TestCase):
                     self.assertEqual(sha, PINNED_ACTIONS[action])
                     self.assertNotIn('allow-unsafe-pr-checkout', step.get('with', {}))
                     seen.add(action)
-        self.assertEqual(seen, set(PINNED_ACTIONS))
+        self.assertEqual(seen, set(PINNED_ACTIONS) - {'actions/download-artifact'})  # simplified build-books no longer downloads artifacts
 
     def test_privileged_book_writer_is_disabled(self):
         doc = workflow('build-unconscious.yml')
